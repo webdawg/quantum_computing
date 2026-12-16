@@ -8,6 +8,7 @@ A research specification for an Earth-scale quantum computer built from quantum 
 
 - [Earth-scale quantum computer specification](SPEC.md)
 - [Video source notes](docs/VIDEO_NOTES.md)
+- [Interactive 3D concept model](models/earth_scale_quantum_system.html)
 
 ## Source video
 

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Earth-scale quantum computer — concept model</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #050812; color: #e8f1ff; font-family: system-ui, sans-serif; }
+    #scene { width: 100%; height: 100%; display: block; }
+    #hud { position: fixed; z-index: 2; left: 16px; top: 14px; max-width: 390px; padding: 12px 14px; border: 1px solid #36537b; border-radius: 8px; background: rgba(5,8,18,.86); line-height: 1.35; }
+    #hud h1 { margin: 0 0 6px; font-size: 17px; }
+    #hud p { margin: 5px 0; font-size: 12px; color: #b9cbea; }
+    #legend { position: fixed; z-index: 2; right: 16px; bottom: 14px; padding: 10px 12px; border: 1px solid #36537b; border-radius: 8px; background: rgba(5,8,18,.86); font-size: 12px; }
+    .swatch { display:inline-block; width:10px; height:10px; margin-right:5px; border-radius:50%; }
+    .label { color: #ffffff; font-size: 13px; font-weight: 600; text-shadow: 0 1px 3px #000, 0 0 5px #000; white-space: nowrap; }
+  </style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Herbertsmithite-inspired quantum-matter control → photonic splitting → 200,000 conceptual ionic laser chambers → crystal-terminated fiber telescope receiver.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p>Drag to orbit · wheel to zoom · right-drag to pan</p></div>
+<div id="legend"><div><span class="swatch" style="background:#62ffad"></span>quantum material / crystal</div><div><span class="swatch" style="background:#40bfff"></span>controlled light path</div><div><span class="swatch" style="background:#ffb642"></span>ionic laser chambers</div><div><span class="swatch" style="background:#ff5f8f"></span>fiber receiver / telescope</div></div>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+import { CSS2DRenderer, CSS2DObject } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/renderers/CSS2DRenderer.js';
+
+const canvas = document.querySelector('#scene');
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0x050812, 75, 210);
+const camera = new THREE.PerspectiveCamera(48, innerWidth / innerHeight, .1, 500);
+camera.position.set(38, 29, 58);
+const renderer = new THREE.WebGLRenderer({canvas, antialias: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const labels = new CSS2DRenderer(); labels.setSize(innerWidth, innerHeight); labels.domElement.style.position='fixed'; labels.domElement.style.inset='0'; labels.domElement.style.pointerEvents='none'; document.body.appendChild(labels.domElement);
+const controls = new OrbitControls(camera, labels.domElement); controls.target.set(0, 2, 0); controls.enableDamping = true;
+scene.add(new THREE.HemisphereLight(0x9fc7ff, 0x080914, 2.1));
+const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(-20, 45, 30); scene.add(key);
+const grid = new THREE.GridHelper(150, 30, 0x193252, 0x0d1b31); grid.position.y = -8; scene.add(grid);
+const mats = {
+  dark: new THREE.MeshStandardMaterial({color:0x101d31, metalness:.55, roughness:.38}),
+  green: new THREE.MeshPhysicalMaterial({color:0x28d58b, emissive:0x063b2a, emissiveIntensity:.7, transparent:true, opacity:.82, transmission:.2, roughness:.2}),
+  copper: new THREE.MeshStandardMaterial({color:0xe07b38, emissive:0x351208, emissiveIntensity:.35, metalness:.75, roughness:.25}),
+  zinc: new THREE.MeshStandardMaterial({color:0x9aaac0, metalness:.4, roughness:.5}),
+  blue: new THREE.MeshBasicMaterial({color:0x40bfff, transparent:true, opacity:.82}),
+  beam: new THREE.MeshBasicMaterial({color:0x70e8ff, transparent:true, opacity:.5, blending:THREE.AdditiveBlending}),
+  gold: new THREE.MeshStandardMaterial({color:0xffad32, emissive:0x7d3300, emissiveIntensity:.9, metalness:.4, roughness:.3}),
+  pink: new THREE.MeshStandardMaterial({color:0xff5f8f, emissive:0x5e082b, emissiveIntensity:.8, metalness:.3, roughness:.3}),
+  mirror: new THREE.MeshStandardMaterial({color:0x8da5c9, metalness:.95, roughness:.12, side:THREE.DoubleSide}),
+  fiberA: new THREE.MeshStandardMaterial({color:0x45d6ff, emissive:0x063b54, emissiveIntensity:.7}),
+  fiberB: new THREE.MeshStandardMaterial({color:0xa77dff, emissive:0x210b52, emissiveIntensity:.7}),
+  fiberC: new THREE.MeshStandardMaterial({color:0xff5bb8, emissive:0x510b36, emissiveIntensity:.7})
+};
+function label(text, position, color='#fff') { const d=document.createElement('div'); d.className='label'; d.textContent=text; d.style.color=color; const o=new CSS2DObject(d); o.position.copy(position); scene.add(o); return o; }
+function box(size, pos, mat, parent=scene) { const o=new THREE.Mesh(new THREE.BoxGeometry(...size),mat); o.position.copy(pos); parent.add(o); return o; }
+function tube(points, radius, mat, parent=scene) { const curve=new THREE.CatmullRomCurve3(points); const o=new THREE.Mesh(new THREE.TubeGeometry(curve, Math.max(12,points.length*8), radius, 6, false),mat); parent.add(o); return o; }
+function glowBeam(a,b,r=.08) { const mid=new THREE.Vector3().addVectors(a,b).multiplyScalar(.5), len=a.distanceTo(b); const o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,8),mats.beam); o.position.copy(mid); o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),new THREE.Vector3().subVectors(b,a).normalize()); scene.add(o); }
+
+// Ground and scale spine
+box([112,.25,20], new THREE.Vector3(0,-7.8,0), mats.dark);
+label('conceptual system axis', new THREE.Vector3(0,-7.2,10), '#8ca9d8');
+
+// Left: quantum matter / herbertsmithite control block
+const slab = box([10,7,7], new THREE.Vector3(-42,0,0), mats.dark);
+slab.material = new THREE.MeshStandardMaterial({color:0x123b32, emissive:0x06261c, emissiveIntensity:.5, metalness:.15, roughness:.42});
+label('HERBERTSMITHITE-INSPIRED QUANTUM MATTER', new THREE.Vector3(-42,5.2,0), '#62ffad');
+label('copper spins · zinc spacers · spin-liquid hypothesis', new THREE.Vector3(-42,-5.1,0), '#b5ffd9');
+// crystal lattice on front face
+for(let layer=0; layer<3; layer++) for(let row=0; row<5; row++) for(let col=0; col<6; col++) {
+  const x=-46.2+col*1.65+(row%2)*.75, y=-2.7+row*1.35, z=-3.62+layer*.22;
+  const c=new THREE.Mesh(new THREE.SphereGeometry(.22,10,8), layer===1 ? mats.zinc : mats.copper); c.position.set(x,y,z); scene.add(c);
+}
+for(let i=0;i<4;i++) { const crystal=new THREE.Mesh(new THREE.OctahedronGeometry(.65,1),mats.green); crystal.position.set(-45+i*2.1,2.8,3.8); crystal.scale.set(.7,1.7,.7); scene.add(crystal); }
+// magnetic/optical control rings
+for(let i=0;i<3;i++){ const ring=new THREE.Mesh(new THREE.TorusGeometry(4.4-i*.65,.055,8,80),mats.green); ring.rotation.x=Math.PI/2; ring.position.set(-42,0,0); scene.add(ring); }
+
+// Splitter and controlled light manifold
+box([4,5,4], new THREE.Vector3(-31,0,0), mats.dark);
+label('quantum-controlled optical splitter', new THREE.Vector3(-31,4.1,0), '#40bfff');
+const prism=new THREE.Mesh(new THREE.ConeGeometry(2.8,4,4),mats.blue); prism.rotation.z=Math.PI/4; prism.position.set(-31,0,0); scene.add(prism);
+const splitTargets=[new THREE.Vector3(-22,5,0),new THREE.Vector3(-22,1.7,0),new THREE.Vector3(-22,-1.7,0),new THREE.Vector3(-22,-5,0)];
+for(const t of splitTargets) glowBeam(new THREE.Vector3(-28.5,0,0),t,.12);
+label('light split / phase and polarization controlled here', new THREE.Vector3(-27,6.7,0), '#a7eaff');
+
+// Ionic chamber field: 200,000 conceptual chambers represented by instancing
+const chamberGroup=new THREE.Group(); chamberGroup.position.set(-4,0,0); scene.add(chamberGroup);
+const chamberGeo=new THREE.BoxGeometry(.075,.075,.075);
+const chamberMesh=new THREE.InstancedMesh(chamberGeo,mats.gold,200000); chamberMesh.instanceMatrix.setUsage(THREE.StaticDrawUsage);
+const dummy=new THREE.Object3D(); const color=new THREE.Color();
+for(let i=0;i<200000;i++) {
+  const x=(i%200)*.105-10.45, y=(Math.floor(i/200)%100)*.105-5.2, z=Math.floor(i/20000)*.42-1.9;
+  dummy.position.set(x,y,z); dummy.updateMatrix(); chamberMesh.setMatrixAt(i,dummy.matrix);
+  color.setHSL(.08+(i%17)/500,.9,.48+(i%5)/30); chamberMesh.setColorAt(i,color);
+}
+chamberGroup.add(chamberMesh);
+box([22,12,4],new THREE.Vector3(0,0,0),new THREE.MeshBasicMaterial({color:0xff9e2c,transparent:true,opacity:.035,wireframe:true}),chamberGroup);
+label('200,000 conceptual ionic laser chambers', new THREE.Vector3(0,6.8,0), '#ffcf76');
+label('instanced array · local ionic actuation / optical emission', new THREE.Vector3(0,-6.3,0), '#ffdca0');
+// manifold trunks
+for(let i=0;i<4;i++) tube([new THREE.Vector3(-21,splitTargets[i].y,0),new THREE.Vector3(-13,splitTargets[i].y*.8,0),new THREE.Vector3(-7,splitTargets[i].y*.5,0)],.11,mats.fiberA);
+
+// Fiber bundles, each with a different conceptual type and crystal terminator
+const bundleYs=[5.2,1.8,-1.8,-5.2], fiberMats=[mats.fiberA,mats.fiberB,mats.fiberC,mats.gold];
+for(let b=0;b<4;b++) {
+  const y=bundleYs[b], fm=fiberMats[b];
+  for(let j=0;j<9;j++) {
+    const z=-2.1+j*.52;
+    tube([new THREE.Vector3(7,y,z),new THREE.Vector3(17,y+(j-4)*.06,z*.7),new THREE.Vector3(29,y*.72,z*.35)],.045,fm);
+    const crystal=new THREE.Mesh(new THREE.OctahedronGeometry(.16,0),mats.green); crystal.position.set(29,y*.72,z*.35); scene.add(crystal);
+  }
+}
+label('fiber bundles with atomically attached crystal interfaces',new THREE.Vector3(17,7.2,0),'#d7b8ff');
+label('type A · type B · type C · reference bundle',new THREE.Vector3(17,-7.0,0),'#c9a9ff');
+
+// Telescope receiver at right: Rubin-like 8.4 m primary concept, not exact engineering replica
+const telescope=new THREE.Group(); telescope.position.set(42,1,0); scene.add(telescope);
+// open paraboloid dish facing left: vertex at x=0, rim toward +x
+const verts=[], inds=[], seg=64, rings=14, R=7.2, depth=3.5;
+for(let r=0;r<=rings;r++){ const q=r/rings, rad=R*q, x=depth*q*q; for(let s=0;s<seg;s++){const a=s/seg*Math.PI*2; verts.push(x,rad*Math.cos(a),rad*Math.sin(a));}}
+for(let r=0;r<rings;r++)for(let s=0;s<seg;s++){const a=r*seg+s,b=r*seg+(s+1)%seg,c=(r+1)*seg+(s+1)%seg,d=(r+1)*seg+s; inds.push(a,b,d,b,c,d);}
+const dish=new THREE.Mesh(new THREE.BufferGeometry(),mats.mirror); dish.geometry.setAttribute('position',new THREE.Float32BufferAttribute(verts,3)); dish.geometry.setIndex(inds); dish.geometry.computeVertexNormals(); telescope.add(dish);
+// focal receiver and support arms
+const focus=new THREE.Vector3(-1.7,0,0); const hub=new THREE.Mesh(new THREE.SphereGeometry(.7,16,12),mats.pink); hub.position.copy(focus); telescope.add(hub);
+for(let a=0;a<4;a++){const ang=a*Math.PI/2; tube([focus,new THREE.Vector3(2.5,Math.cos(ang)*4.7,Math.sin(ang)*4.7)],.09,mats.pink,telescope);}
+box([3,1.4,1.4],new THREE.Vector3(5,0,0),mats.dark,telescope);
+label('RUBIN-OBSERVATORY-SCALE TELESCOPE RECEIVER',new THREE.Vector3(42,10,0),'#ff7fa5');
+label('8.4 m primary-mirror reference scale',new THREE.Vector3(42,-9,0),'#ffadc6');
+label('crystal-coupled focal interface',new THREE.Vector3(38,4,0),'#bfffee');
+// incoming light rays from fiber crystal tips to focal point
+for(let i=0;i<16;i++){ const y=-5.8+i*.78,z=-3+i*.4; glowBeam(new THREE.Vector3(29,y*.72,z*.35),new THREE.Vector3(38.5,0,0),.035); }
+
+// scale labels and annotation arrows
+label('controlled light',new THREE.Vector3(-20,7.5,0),'#40bfff');
+label('ionic work layer',new THREE.Vector3(-3,8.0,0),'#ffb642');
+label('received optical output',new THREE.Vector3(31,6.5,0),'#ff5f8f');
+
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);labels.setSize(innerWidth,innerHeight);});
+function animate(){ requestAnimationFrame(animate); controls.update(); renderer.render(scene,camera); labels.render(scene,camera); }
+animate();
+</script>
+</body>
+</html>
