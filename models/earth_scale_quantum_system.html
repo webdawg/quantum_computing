@@ -74,16 +74,20 @@ function makeOtherWorldTexture() {
 function addStarlightExperiment() {
   if(experimentCount>0) return;
   experimentCount=1;
-  const y=-6.2;
-  const input=interactive(new THREE.Mesh(new THREE.SphereGeometry(.55,16,12),mats.gold), 'INPUT: STARLIGHT', 'The first experiment begins with starlight as the input stream. The star is a visual source marker; record direction, arrival time, spectrum, intensity, polarization, phase/coherence where measurable, spatial structure, angular structure, correlations, and instrument state.', 'Experiment input state'); input.position.set(-53,y,0); scene.add(input); experimentObjects.push(input);
-  for(let i=0;i<8;i++){ const a=i*Math.PI/4; glowBeam(new THREE.Vector3(-53+Math.cos(a)*.7,y+Math.sin(a)*.7,0),new THREE.Vector3(-53+Math.cos(a)*1.7,y+Math.sin(a)*1.7,0),.045); }
+  const y=14;
+  const diagramMaterial=new THREE.MeshBasicMaterial({color:0x102d4c,transparent:true,opacity:.28,wireframe:true});
+  const diagram=box([104,.18,12],new THREE.Vector3(0,y-1.2,-2),diagramMaterial); experimentObjects.push(diagram);
+  const input=interactive(new THREE.Mesh(new THREE.SphereGeometry(.8,16,12),mats.gold), 'INPUT: STARLIGHT', 'The first experiment begins with starlight as the input stream. The star is a visual source marker; record direction, arrival time, spectrum, intensity, polarization, phase/coherence where measurable, spatial structure, angular structure, correlations, and instrument state.', 'Experiment input state'); input.position.set(-38,y,0); scene.add(input); experimentObjects.push(input);
+  for(let i=0;i<8;i++){ const a=i*Math.PI/4; glowBeam(new THREE.Vector3(-38+Math.cos(a)*1.0,y+Math.sin(a)*1.0,0),new THREE.Vector3(-38+Math.cos(a)*2.1,y+Math.sin(a)*2.1,0),.06); }
+  const ionicNode=interactive(new THREE.Mesh(new THREE.SphereGeometry(1.05,16,12),mats.blue), 'IONIC COMPUTE STATE', 'The intermediate experiment state: laser readout channels, ionic device state, control operations, health data, errors, and all measurements collected while the starlight stream passes through the system.', 'Experiment intermediate state'); ionicNode.position.set(0,y,0); scene.add(ionicNode); experimentObjects.push(ionicNode);
+  for(let i=0;i<16;i++){ const a=i*Math.PI/8; glowBeam(new THREE.Vector3(Math.cos(a)*1.2,y+Math.sin(a)*1.2,0),new THREE.Vector3(Math.cos(a)*1.9,y+Math.sin(a)*1.9,0),.025); }
   const outputMaterial=new THREE.MeshStandardMaterial({map:makeOtherWorldTexture(),emissive:0x07152c,emissiveIntensity:.35,roughness:.8});
-  const output=interactive(new THREE.Mesh(new THREE.SphereGeometry(.9,24,16),outputMaterial), 'OUTPUT: IMAGE FROM ANOTHER WORLD', 'This generated world image represents the experiment output: a reconstructed reflection or image of the space where the input light was generated. It is a data product to compare against the input stream, not automatically a confirmed image of another world or proof of source location.', 'Experiment output state; interpretation required'); output.position.set(53,y,0); scene.add(output); experimentObjects.push(output);
-  for(let i=0;i<8;i++){ const a=i*Math.PI/4; glowBeam(new THREE.Vector3(53+Math.cos(a)*1.0,y+Math.sin(a)*1.0,0),new THREE.Vector3(53+Math.cos(a)*1.8,y+Math.sin(a)*1.8,0),.035); }
-  tube([new THREE.Vector3(-53,y,0),new THREE.Vector3(-47,y,0),new THREE.Vector3(-42,y,0)],.08,mats.fiberA); tube([new THREE.Vector3(42,y,0),new THREE.Vector3(48,y,0),new THREE.Vector3(53,y,0)],.08,mats.fiberC);
-  label('INPUT · STARLIGHT',new THREE.Vector3(-53,y-1.1,0),'#ffd36b'); label('OUTPUT · IMAGE FROM ANOTHER WORLD',new THREE.Vector3(53,y-1.3,0),'#ffadc6');
-  experimentObjects.push(label('ST★RLIGHT EXPERIMENT 01',new THREE.Vector3(0,y-1.1,0),'#fff0a3'));
-  document.querySelector('#experiment-log').textContent='Experiment 01 added: starlight → source-space reflection';
+  const output=interactive(new THREE.Mesh(new THREE.SphereGeometry(1.35,24,16),outputMaterial), 'OUTPUT: IMAGE FROM ANOTHER WORLD', 'This generated world image represents the experiment output: a reconstructed reflection or image of the space where the input light was generated. It is a data product to compare against the input stream, not automatically a confirmed image of another world or proof of source location.', 'Experiment output state; interpretation required'); output.position.set(38,y,0); scene.add(output); experimentObjects.push(output);
+  for(let i=0;i<8;i++){ const a=i*Math.PI/4; glowBeam(new THREE.Vector3(38+Math.cos(a)*1.4,y+Math.sin(a)*1.4,0),new THREE.Vector3(38+Math.cos(a)*2.5,y+Math.sin(a)*2.5,0),.05); }
+  tube([new THREE.Vector3(-36,y,0),new THREE.Vector3(-19,y,0),new THREE.Vector3(-2,y,0)],.11,mats.fiberA); tube([new THREE.Vector3(2,y,0),new THREE.Vector3(19,y,0),new THREE.Vector3(36,y,0)],.11,mats.fiberC);
+  experimentObjects.push(label('INPUT · STARLIGHT',new THREE.Vector3(-38,y-2.2,0),'#ffd36b')); experimentObjects.push(label('IONIC COMPUTE STATE',new THREE.Vector3(0,y-2.2,0),'#75dfff')); experimentObjects.push(label('OUTPUT · IMAGE FROM ANOTHER WORLD',new THREE.Vector3(38,y-2.5,0),'#ffadc6'));
+  experimentObjects.push(label('★ STARLIGHT EXPERIMENT 01 · METAPHYSICAL DATA FLOW ★',new THREE.Vector3(0,y+3.2,0),'#fff0a3'));
+  document.querySelector('#experiment-log').textContent='Experiment 01 added above device: starlight → ionic state → other-world image';
   document.querySelector('#add-starlight').disabled=true;
 }
 function clearExperiments() { for(const object of experimentObjects) { if(object.parent) object.parent.remove(object); else if(object.element?.parentNode) object.element.parentNode.removeChild(object.element); } experimentObjects.length=0; experimentCount=0; document.querySelector('#experiment-log').textContent='No experiment added'; document.querySelector('#add-starlight').disabled=false; }
