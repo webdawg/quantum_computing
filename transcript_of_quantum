@@ -1,0 +1,1714 @@
+[applause]
+[applause]
+Good evening. Tonight, I would like to
+tell you how to grow a quantum computer.
+So the idea of a quantum computer was
+devised by physicist Richard Feynman in
+1984.
+And his idea was simple. He said, the
+world of atoms and molecules is governed
+by the laws of quantum mechanics. And
+these laws uh are exponentially
+difficult to simulate using any possible
+computer.
+So you could take that as a challenge.
+You could say, okay, that means that
+we're not going to be able to simulate
+them. But Feynman said it could also be
+an opportunity because if we can harness
+the power of the quantum world, the laws
+of quantum mechanics, then that means
+that we could make computers that are
+exponentially more powerful than any
+with our current existing technologies.
+So it's often said that the applications
+of theoretical physics lie something
+like 50 years into the future. So the
+things I'm going to be telling you about
+tonight are not technologies that you'll
+expect to see in the next 5 years or
+even the next 10 years, but we're going
+to be thinking ahead to something like
+50 years ahead.
+And on that sort of timeline, maybe some
+of the things I'll tell you later on
+will be realized.
+So here's a timeline. Here we are in
+2026, and tonight we're going to be
+thinking ahead 50 years to 2076,
+something like that.
+So for the purposes of this talk, I'd
+like you to imagine we have access to a
+time machine. Here it is. And it's going
+to take us on this journey into the
+future.
+Before we go to the future, we're first
+going to take a step back and look at
+the past. We're going to go back to 1955
+and look at what I'm calling the dawn of
+computers. Where did computers come from
+and how did they get to be these ever
+present things that are part of our
+daily life?
+From there, we're going to jump forward
+to 1985 and we're going to look at these
+ideas that Feynman was referring to.
+We're going to look at these aspects of
+the quantum world that make it different
+from our own and see what it is we need
+to harness.
+From there, we're going to jump ahead to
+2076. Now, the particular technology I'm
+going to be telling you about tonight,
+this imagined future that might one day
+come to to realization is the idea of
+quantum matter.
+So this is one particular approach to
+making a quantum computer and that's
+what I'll be talking about tonight. And
+then in the last part of the talk, I'm
+going to tell you about some very recent
+experiments that have taken place which
+have hopefully set us on this timeline
+to make sure that that's the future
+we're heading towards.
+So I'm going to tell you about the the
+experiment in the last part of the talk
+in the last 20 minutes or so. So we've
+got some very recent results to tell you
+that have relevance to this possible
+future.
+So we start in 1955 with the dawn of
+computers.
+So computers were once the size of large
+rooms. Here's a picture of an early
+computer. This is a computer called
+ENIAC.
+This actually was decommissioned in
+1955, so around about 10 years before
+then. And you can see that ENIAC was the
+size of a large room. It also wasn't
+very powerful compared to modern
+computers.
+In fact, I worked out that the computing
+power of ENIAC in that room these days
+would fit into an area smaller than a
+human red blood cell. So we've got a lot
+better at making them.
+Those two things are connected, the size
+and the power, because if you want your
+computer to be twice as powerful, you
+can just take two computers and stick
+them together. Okay? So if you can make
+them smaller, you can make them more
+powerful.
+So what is it that changed in 1955 or
+thereabouts?
+Well, I would argue it's that we came to
+understand a new state of matter. Now,
+that might sound surprising. You might
+think, well, don't we only have four
+states of matter, solids, liquids,
+gases, and plasmas? But in a modern
+understanding, there are many more. For
+example, we can have something like a
+magnet. So
+a magnet is a solid, but it's also
+magnetic. If we heat it up above a
+certain temperature, it stops being
+magnetic, but it stays being solid. And
+we cool it down, it becomes magnetic
+again, but it stays a solid. So you see
+that its magnetism is separate from its
+being a solid, liquid, or gas.
+The state of matter we came to
+understand in the mid-1950s
+lives inside this crystal here. Let me
+show it to you. I'll put it on this
+plate. And perhaps we can Uh can we get
+a camera on that to take a look at it?
+Can we focus on this guy? There we go.
+Okay. I'm actually going to take
+suggestions. Does anyone know what this
+crystal is? It's I'll give you a couple
+of clues. So it's an element on the
+periodic table, and it's arguably the
+most important crystal of the 20th
+century owing to its relevance to
+computers. I'm hearing silicon. Yes.
+Yeah. Yes, very good. It's silicon,
+exactly right. This is a crystal of
+silicon. So what does it So, okay.
+What's this new state of matter I've
+been telling you about? Silicon contains
+within it a state of matter that we call
+a semiconductor.
+So it's intermediate in its ability to
+conduct electricity between conductors
+like metals and insulators like rubber.
+I say we came to understand it in the
+mid-1950s because it was actually
+discovered over a century before. So a
+long way from us in time, but actually
+very close to us in space because it was
+discovered downstairs here at the Royal
+Institution by Michael Faraday. In fact,
+we have his original lab book here.
+Could we get a camera on his lab book?
+So this is the actual thing. I'
+good.
+That's it. So that's Faraday's original
+writing. Uh he actually bound the book
+himself. He was a bookbinder originally.
+So this is one of the books he bound. Um
+we maybe can't see it on the camera, but
+if you read very closely at the top, it
+says 1833.
+And this was his first discovery of what
+we now understand to be the
+semiconductor.
+So it was sulphuret of silver was the
+material he was looking at. And he's
+written uh just next to it, very
+strange.
+Um So he noted that all conductors known
+before, such as metals, were known to
+get worse at conducting electricity when
+they heated up. The reason this
+sulphuret of silver was very strange was
+that he found that it actually got
+better at conducting when it was heated.
+In fact, the exact quote from the page
+is, in direct contrast with the
+influence of heat upon metallic bodies.
+And in fact, that had been worked out by
+his uh mentor Humphrey Davy, also here
+in the Royal Institution.
+Thank you. We don't need to look at that
+anymore. We'll go back to the slides,
+please. Thank you.
+So that was the semiconductor. We didn't
+call it that in 1833, but in 1955 we
+came to understand it. We needed to
+understand the quantum world in order to
+understand semiconductors.
+So what's it got to do with computers?
+Well, Faraday's observation was that I
+apply heat here and then a current can
+flow here.
+That doesn't sound like much, but it's a
+simple piece of logic. These days we
+don't run computers using heat, but we
+do uh use the same basic reasoning. We
+say if I apply a voltage between these
+two points, then a current can flow
+between these two points, if A, then B.
+And if you have that basic piece of
+logic, you can chain it together many
+millions or billions of times a second,
+and you can carry out any logical
+process you would like, and that could
+lead to computer programs, video games,
+what have you. In the end, they all
+reduce to logical statements.
+So the earlier computer, the ENIAC, was
+uh was a giant thing. It filled a room.
+The reason for that at heart was that we
+had to manufacture the individual
+computing components. They would have
+looked something a bit like this. Um
+this is a thermionic valve.
+It's actually an original one from
+something like the 1960s. And the
+individual uh pieces of logic being
+carried out by ENIAC would have been
+carried out by thermionic valves. And
+these would also store the ones and
+zeros that computers use to store their
+information.
+So as long as we were having to
+manufacture these computing elements as
+devices, then we were limited in our
+ability to make computers smaller by our
+engineering ability.
+As soon as came to understand the
+semiconductor inside silicon, we were no
+longer uh limited by our engineering
+ability, we were then only limited by
+science itself, by nature.
+Because at that point, we switched from
+thermionic valves to transistors. And
+transistors we can make simply by
+cutting up crystals of silicon. I say
+simply, we there's a lot more to it than
+that, but at heart, we're growing them
+as naturally occurring minerals.
+So if we take a look at the next slide,
+here's a picture of a crystal of silicon
+uh that would be used in the modern
+computing industry. It's massive. You
+can see it's a lot bigger than me. If
+you could zoom down to the atomic scale,
+you would find it's essentially
+atomically perfect. They're incredibly
+perfect giant crystals, these things. So
+we've got very good at growing these
+things, and it's ultimately that that
+you take and you chop up and you turn it
+into integrated circuits that become
+computers.
+Okay. So these days, the race is on to
+build a quantum computer. They look
+something like this. You may have seen
+pictures of them. So why would we like
+to make a quantum computer?
+Well, there's Feynman's observation that
+they can be exponentially more powerful
+than any traditional computer. They can
+do certain calculations therefore
+exponentially faster. And the reason we
+would like one is that some of those
+calculations are potentially very
+important.
+So one that's often mentioned is the
+idea of drug discovery. If we want to
+know how a molecule behaves in different
+environments, for example, in the human
+body, at the moment, there's an element
+of trial and error and experiment
+because we can't work out how a molecule
+will behave because that statement is
+governed by the laws of quantum
+mechanics, and it's exponentially hard
+to simulate.
+If we had a quantum computer, we could
+in principle design molecules to have
+different effects. We would know exactly
+how they behave in different
+environments. So an example that's often
+given is we might want to design a drug
+that could be a cure for some disease.
+Maybe we try and come up with a cure for
+cancer or something. Again, it's not
+going to happen tomorrow, but maybe one
+day we would be able to do that if we
+had a quantum computer. So it could
+potentially transform medicine. From a
+scientific point of view, one of the
+benefits of a quantum computer would be
+simulating the quantum world. So at the
+moment, if we want to understand the
+elementary particles and their
+interactions, we do that experimentally
+again. We go to somewhere like CERN, we
+smash particles together, put a lot of
+energy into a region of space, and we
+see what comes out.
+Again, we're limited in our ability to
+simulate what's going to happen there
+because those processes are quantum. If
+we had a quantum computer, we could
+simulate them and work out what's going
+to happen. So it would save us the time
+and money and effort of actually having
+to do it in CERN, but it would also mean
+we could go beyond what we could ever
+possibly achieve with particle
+accelerators on Earth. So we could
+answer some of the deepest questions
+that we have. Ask We can answer
+questions about the nature of the
+elementary particles and their
+interactions, but also the birth of the
+universe. What was it like in its early
+stages? What is the nature of black
+holes? Where's the universe going? All
+these sorts of things, if we had a
+quantum computer, we could try and make
+progress on those questions. So for all
+these reasons, we would love a quantum
+computer.
+Do we have one? Well, yes and no. Here's
+a picture of a quantum computer. You can
+buy this commercially.
+Uh in fact, it's I think the same
+company that made ENIAC.
+And uh you can run things on these. I'm
+running programs on a quantum computer
+right now with some collaborators.
+But the programs people are running are
+not things that we would have wanted to
+uh run. They're not things that we want
+to know the answer to. That's not
+currently what this quantum computers
+are doing. So the thought sort of thing
+we're running is a program that tests
+the ability of the quantum computer,
+trying to make it work better, that kind
+of thing. Okay? So it's really just
+testing the hardware. We haven't yet run
+any program where we would really have
+wanted to know the answer to that, were
+it not for showing the computer works.
+So if we take a look at the IBM quantum
+computer here, we see it is again the
+size of a large room. In fact, it looks
+remarkably similar to ENIAC in the early
+1950s.
+So why is that? Well, I would argue that
+ultimately it's really the same reason.
+There are various technologies we're
+using for trying to make a quantum
+computer. Some use
+some trap atoms with laser beams.
+There's all sorts of totally different
+approaches.
+But at the end of the day, all of them
+require us to manufacture the individual
+computing elements. So we're at the kind
+of quantum stage of trying to make
+things like thermionic valves. And as
+long as we're having to manufacture the
+individual computing elements, we're
+going to be limited in our ability to,
+well, our engineering ability is going
+to limit our ability to progress
+further.
+So the idea I'm going to put to you
+tonight is that perhaps what we want to
+be doing is finding an equivalent of
+silicon. We want something like a
+silicon for the 21st century.
+Ideally, a naturally occurring mineral,
+because that means it's easy to grow.
+And within it, we want to find a new
+state of matter. So the silicon's a
+solid, but it contains within it the
+state of matter that is the
+semiconductor.
+What we would like to find is some new
+naturally occurring mineral, and it has
+within it a new quantum state of matter
+that will allow us to run quantum
+computations in the same way that
+silicon lets us do computations at the
+moment.
+Okay. So I've shown you the dawn of
+computers, and I would say the dawn of
+computers really started when we came to
+understand that new state of matter
+that's contained within silicon.
+Let's jump ahead now to 1985, a classic
+transition in a time machine from 1955
+to 1985. And we'll take a look at the
+idea of quantum computers. In
+particular, what was it that Richard
+Feynman was proposing we harness? What
+are these mysterious properties of the
+quantum world?
+So it's an interesting fact that we
+don't actually know which of the various
+mysterious properties of quantum systems
+we want to take advantage of to make a
+quantum computer. There are many of
+them. There are lots of mysteries and
+paradoxes, and maybe you've heard of
+some of them. We certainly need to put
+those things to use because we have to
+take advantage of whatever makes the
+quantum world different to our own, and
+those things are the paradoxical things.
+But exactly which of them uh we need to
+take advantage of, we don't know.
+However, I would claim that all the
+mysteries of quantum mechanics really
+reduce to one thing.
+So in our world, our day-to-day lives,
+there are things that are true and
+things that are false. And there's
+nothing in between those two. That's a a
+principle of logic called the law of the
+excluded middle, that true things are
+not false and there's nothing in
+between. All statements are either true
+or false. That changes in quantum
+mechanics. There's a whole world of
+possibilities between true and false.
+And actually we draw it as a little
+globe like this. So for example, we can
+have things that are in some sense true
+and false simultaneously.
+And we write those as say true plus
+false. For experts in the audience, we
+actually divide by the square root of
+two, but that's not going to be
+important here, so I won't do it. So
+we'll leave it like that.
+So what does that mean for it to be true
+plus false? Well, it means that before
+we measure, it has some probability to
+either be true or false. When we
+measure, we find that it's always either
+true or false. And that's the thing that
+leads to all the mysteries in quantum
+mechanics. It's called the measurement
+problem. Why does it appear to us that
+something that we know to not have been
+either true or false before we measure,
+when we measure, it always appears to be
+one or the other?
+And trying to answer that is where you
+come up with your interpretations of
+quantum mechanics. People propose things
+like there are many worlds and that kind
+of thing, but we don't have a scientific
+answer to that question.
+I should say there are also other things
+on this globe. There's a whole globe's
+worth of stuff. Um the only other one
+I'm going to mention is that just as
+true has its opposite in false, true
+plus false has its opposite in true
+minus false.
+So something is true plus false, then it
+is definitely not true minus false and
+vice versa. It's not too important, but
+I'm just going to use these symbols with
+something plus something and something
+else minus something else.
+So fortunately, you don't just have to
+take my word for all this.
+Quantum mechanics is definitely very
+bizarre and paradoxical, super
+mysterious and magical even, but at the
+end of the day, it's the simplest
+explanation we've ever been able to come
+up with to explain the results of
+experiments. And I have an experiment
+here to show you one of the reasons we
+believe in these types of things. So
+could we switch to the camera that is
+set up to show this torch over here.
+Perfect. Thank you. So, what I have here
+is a torch and it's shining through some
+3D glasses from a cinema, borrowed,
+let's say, although I'm not sure they're
+getting them back cuz I've had to rip
+the legs off at this point.
+So, just some 3D glasses. Can we take a
+look through? Perfect. Okay. So, you're
+seeing the light coming through the
+glasses there. If I take a second pair
+of glasses and I've rotated them through
+90 degrees and I bring them in the way,
+we should see the light gets blocked
+out. That's perfect.
+Okay. So, that's blocking the light. If
+I were to rotate them, you it would not
+block all of the light. So, if we switch
+back to the slides for a second.
+Thank you. So, what's happening here?
+Well, 3D glasses use the polarization of
+light. So, light is an electromagnetic
+wave. It has an electric field
+oscillating at 90 degrees to a magnetic
+field.
+And we can say with the first pair of
+glasses that it's going to let the light
+through if the electric field is
+vertical. So, we call that vertically
+polarized. So, we can ask, is it true
+that the light is vertical or the
+polarization is vertical?
+And we set up the pair of polarizers
+like this. And so, the first pair of
+glasses is going to let the light
+through if it is true that the light is
+vertically polarized.
+And then the second pair of glasses is
+only going to let it through if it's
+false that it is vertically polarized.
+It wants it to be horizontally
+polarized. And so, when it gets to here,
+all the light gets blocked because if
+something is true, then it is not false.
+It's the law of the excluded middle.
+Okay. So, let's go back to the glasses
+demonstration
+on the camera.
+We're going to appear in a second. Uh
+there we go. Perfect. Okay. So, light
+coming through the first pair and then I
+bring the second pair in the way and it
+blocks all the light.
+If I take a third pair of glasses, of
+course, nothing's going to change. All
+the light is already blocked by the two
+pairs. And sure enough, if I bring a
+third pair of glasses, it doesn't do
+anymore. It can't block any more light.
+It's already totally blocked. But now
+take a look what happens when I
+introduce it between the first two
+pairs.
+Do you see that?
+[gasps]
+I'm not touching anything.
+I wanted to use authentic cinema 3D
+glasses, so you know I'm not cheating
+you here.
+Okay, so what's happening? That's cool,
+right?
+No light's getting through, and I put
+something that blocks light, and somehow
+now the light is getting through again.
+Okay, let's go back to the slides again
+and try and understand it.
+So, we set it up as before. Is it true
+that the light is or the polarization is
+vertical? Well, it gets through the
+first one just as before if it's true.
+But now we put a second pair in the
+middle, and we put it at 45 degrees. So
+is it true that it's vertical? Well, it
+kind of, but it's kind of true that it's
+false as well. It's halfway between. And
+in fact, quantum mechanically, it's true
+plus false. It's that thing that lived
+somewhere else on that globe.
+And so now when it gets to the last pair
+of glasses that let it through when it's
+false, well, there is a component of
+false in there. We have true plus false,
+and half of that is false. So it
+actually now gets through. And you can
+just see this experimentally.
+Okay? So it's mysterious, definitely,
+but it quantum mechanics is the simplest
+explanation for experiments such as
+this. You can just go and purloin some
+glasses from the cinema yourself and
+test this out.
+Okay? So
+let's put all this into the language of
+computers. So historically, computers
+used magnetism to store information. In
+fact, probably a lot of the hardware
+people would still use for computers at
+home will still use magnetism. And a
+magnet can point up like this, and we
+could say that's a one if the magnet's
+up.
+And it can point down, and that would be
+a zero, say. Actually, they would be on
+a magnetic tape, and it would be domains
+that point one way or another.
+So a quantum magnet we can denote like
+this. We're going to draw this symbol
+around it. When we do this kind of
+angled bracket, that means the thing
+inside is quantum. So when we have a
+quantum magnet, it can also be up or
+down, but now we have something like
+this. We say, is it true that north is
+up? Well, it can be true plus false.
+This is what we call a quantum
+superposition.
+In some sense, it's both, but when we
+measure, we'll find it's always either
+one or the other.
+If we take two magnets, they want to
+point oppositely to each other. Here we
+go. I've got a couple of magnets here.
+If I try to put them like that, they
+repel each other and they stick like
+that.
+So we could have north up and uh on one
+side, north down on the other, or we
+could have it the other way around.
+And then quantum mechanically, we can
+have things like this.
+Up, down, minus, down, up. So what this
+means is that if they're in a
+superposition again, but if I measure
+the left one and find that it's up, then
+the other one is definitely down.
+So this is an example of what we call
+quantum entanglement. Their fates are
+entangled in a sense, because when I
+measure one, it tells me about the
+other. But before I measured the one, uh
+both of their fates were superimposed.
+Okay? So they're they're entangled with
+one another.
+All right. So those are the two things
+we're going to take advantage of
+tonight, to try and work out how to make
+a quantum computer.
+All right. So at this point, we're going
+to take our jump into the future, and
+we're going to look at this possible
+future in which we make quantum
+computers out of matter. So we're going
+to jump ahead to 2076 and quantum
+matter. I'm going to take my jacket off
+because I'll have to do a a little bit
+of moving around in a minute.
+Okay.
+So I have a candidate for you for the uh
+silicon of the 21st century.
+This crystal that naturally occurs that
+has within it the properties we need for
+a quantum computer.
+Its name, I think is one of the funniest
+names of a mineral I've ever heard.
+Its name is herbertsmithite.
+It's funny, isn't it? I I think I
+wondered why it's so funny, and I
+thought, I think it's because it sounds
+like Herbert was his first name and
+Smith was his surname.
+And so it it's like first name,
+surname-ite. And that sounds a bit
+silly. You'd think, why is it not just
+called his surname? Uh so I looked him
+up, and his name was George Frederick
+Herbert Smith, which doesn't really
+answer the question because it could
+still be a double-barreled surname or
+not. So I looked up what else is named
+after him, and there are three things.
+And one of the others is smithite. So
+that shows this was the funny thing
+after all, because it could have been
+called smithite, so Herbert must have
+been how he was known. Um
+In fact, the third thing that's named
+after him is Herbert's rock wallaby.
+And since the first two were types of
+rock, I assumed a rock wallaby must be a
+type of rock that looks like a wallaby.
+Actually, it's a type of wallaby that
+lives on a rock. Here he is. This is
+Herbert's rock wallaby. He's very sweet.
+He's always on a rock when you see him.
+So George Frederick Herbert Smith was a
+curator at the British Museum and he got
+sent all sorts of things. Um Herbert
+Smithite was actually named in his
+honor. He'd uh he'd died before it was
+discovered in 2004.
+So I've got I I showed you a picture of
+it that I found on the internet earlier,
+but I actually have a piece of it here,
+a naturally occurring piece. So if we
+could get a picture of that.
+So my friend and collaborator Aaron
+Breidenbach provided this. Can we get a
+kind of angle on it where we can see it?
+Um Maybe not. I'll just hold it up. Here
+we go. It's very beautiful, very
+delicate though. Here we go. You see it
+glistening. Um
+Why am I There we go.
+Beautiful green color.
+Um So Aaron was growing this and other
+quantum materials in Stanford for his
+PhD. And then after his PhD, he went off
+to South America on an expedition to
+look for naturally occurring crystals,
+and he found them. This is one of the
+crystals he found uh in a mine in South
+America.
+So actually, it's got this beautiful
+green color to it. Can anybody guess any
+of the elements present in that mineral
+based on its color?
+Yes, I'm hearing copper. Exactly. Yeah,
+exactly right. And that's the bit we
+care about in fact. So here's the
+chemical formula for Herbert Smithite up
+at the top there. It's a complicated
+formula, but the bits we care about are
+the copper and the zinc.
+So actually, they're copper two plus
+ions. And the reason care about those is
+that a copper two plus ion has its own
+magnetic field. We call the quantum
+magnetic field a spin. And each copper
+two plus ion has a spin. So it's got a
+magnetic field so we can do ones and
+zeros just like we used to store um
+information on computers with, but it's
+got quantum magnetic fields, so they
+rather than being bits of information,
+ones and zeros, it can be qubits.
+And it can take any position on that
+globe I showed you before. Then we have
+these layers of zinc in between, and the
+zinc is non-magnetic, so it acts as a
+very useful spacer that separates the
+layers so we can consider one layer at a
+time.
+So let's take a look from above at one
+of those layers of copper ions.
+The the structure looks something like
+this. So there's a copper ion living
+wherever two of those lines meet.
+And each of them has a magnetic field
+something like this. So I've drawn the
+magnet the the arrow here is showing us
+where north points for example. So we
+can have one pointing up like this.
+And then if I take two magnets like
+this, I bring them together, they want
+to point oppositely to each other.
+And so one of the neighbors is going to
+try and point down. But they have a
+third neighbor on the same triangle. So
+what's that one going to do? If I point
+it up, then it's happy in one direction,
+but then it has two magnets pointing in
+the same direction and they're unhappy.
+So there's nothing you can do. One of
+them's going to have to be in trouble.
+They're not always going to be happy at
+the same time.
+Okay. So how does it get out of this
+situation? Well first, is it true that
+we have to have one up and one down uh
+when they're quantum magnets? Well no,
+they can do something else. In fact, the
+lowest energy state for two quantum
+magnets is to do this. They become
+entangled and they become up down minus
+down up. So if I measure the left one
+and I find it to be up, the right one is
+definitely down and vice versa. But
+before I've measured them, they're
+somehow both.
+So if two copper ions are entangled, I'm
+going to denote it with this purple
+edge.
+Okay, so then you could say, all right,
+maybe the the lowest energy
+configuration is to pick a partner for
+each of the coppers and have them all
+become quantum entangled, okay, with one
+of their neighbors. But then you'd say,
+okay, maybe, but why did I pick that
+pattern and no other? And the answer is
+I don't have to pick one because it's
+quantum mechanics.
+So here I go. Here's that picture from
+before. I've drawn the quantum state
+symbol around it. And I can do that, but
+I can make a superposition where I
+rearrange some of it. The gold edges
+there are are rearranged compared to the
+purple. And I can add that into a
+superposition. And then I can rearrange
+again, and I can add that as well. And
+so on and so forth. In fact, there's an
+exponentially large number of
+configurations of these things, and all
+of them appear with equal weight in this
+quantum superposition.
+So there you get the kind of um
+exponential difficulty Feynman was
+referring to, but you also have the kind
+of exponential benefit of a quantum
+computer if we can harness it.
+So at the end of this process, it's no
+longer true that each of the sites is
+paired up with one of its neighbors, is
+now paired up with all of them, and all
+of those are paired up with all of their
+neighbors and so on and so forth, so
+that in the end, everything is quantum
+entangled to everything else.
+And this results in what we call a new
+quantum state of matter is what's called
+the quantum spin liquid. I've drawn it
+in this kind of mysterious blurred out
+way because I don't have a good way to
+represent quantum pictures in my slides.
+So a quantum spin liquid, their quantum
+spins, remember spin is the name for the
+magnetic field when it's quantum. So
+each copper ion has one of those. And
+it's a liquid because it really in some
+senses behaves like a a quantum fluid.
+So I think it's worth pausing at this
+point to to take this on board because
+if you've heard of quantum entanglement
+before, you've probably heard it
+described in terms of uh taking two
+particles, maybe two photons, and
+carefully preparing an experiment that's
+very difficult to do and measuring one
+and measuring another with very precise
+timing, this kind of thing, and then
+establishing these mysterious
+correlations between them.
+And that's true. That's how we discover
+quantum entanglement. But if we're
+right, if a quantum spin liquid exists
+in herbertsmithite, then actually all
+the atoms or all the copper ions in
+herbertsmithite are quantum entangled to
+all the others, and that occurs
+naturally. We didn't have to do
+anything.
+So this crystal that Aaron found in
+South America in a mine is just
+naturally all quantum entangled with
+itself. And I just find that deeply
+profound. I think that's probably the
+most profound fact I know about our
+universe, assuming it's true.
+Now I have to convince you of that.
+Okay.
+So let's go back to looking at one of
+our pictures because then I can actually
+show you the picture rather than just
+having to smear it out.
+So there's something even more
+mysterious going on here. When we've got
+this quantum spin liquid, this new
+quantum state of matter in the
+herbertsmithite, what happens when we
+put a bit of energy in there? Because
+this was trying to minimize the energy.
+But things at um when there's
+temperature around, which there always
+is, then things already have a bit of
+energy.
+So if we put some energy into this, we
+actually break the entanglement between
+a pair of sites.
+And when we break the entanglement,
+it'll do something like this. So now
+those two sites are now disentangled,
+and it's really true that one really is
+up and one really is down, whether I'm
+measuring or not. Okay?
+So that costs me a bit of energy, but
+then at zero energy cost, I can
+rearrange which things are entangled to
+which others.
+So for example, I can entangle one of
+those sites at the cost of disentangling
+another site.
+And I can do that to the other particle
+as well, sorry, to the other site. Okay.
+Something like this. So by rearranging
+which things are entangled to each
+others, I'm moving around the things
+that are disentangled.
+Now it's bear in mind what's really
+happening here. The copper ions are just
+sat stationary. They're not moving at
+all, completely fixed in that solid.
+They have magnetic fields. What's
+happening is that the pattern of
+entanglement is changing, but nothing
+else is moving.
+Okay? It's just a a movement of the
+quantum fluid if you want to think of it
+that way.
+But you can see the end result. When I
+change the pattern of entanglement like
+this, it clearly looks like there's two
+things there, two particles even, moving
+around, right? right? that's exactly how
+we think of We'd refer to these things
+as emergent particles. They're like new
+particles that can only exist inside
+matter. And in fact, these ones will
+only exist inside quantum spin liquids.
+The name of these particles, we call
+these things spinons. And they because
+they're pure quantum spin. In fact,
+their properties are remarkably similar
+to electrons, but they have no electric
+charge.
+So in all of the ways, they're basically
+like an electron. They have basically
+the same mass. They have the same
+magnetic field as an electron, the same
+spin, but they don't have any charge.
+And they we if we're right, they really
+uh emerge naturally inside these uh in
+this quantum spin liquid.
+So it's actually these new particles,
+these spinons, which will allow us to
+carry out quantum computation. Let me
+explain that idea because it is it is
+very mysterious. So this proposal was
+made in 1997 by another theoretical
+physicist, a man named Alexei Kitaev.
+And it's it's another deeply profound
+idea. So Kitaev wrote this paper where
+he was saying, imagine we have, well, we
+had already imagined these particles
+exist, but he said, imagine there are
+these particles and they have this
+mysterious property that if I take one
+and I move it around another, it doesn't
+matter how far away or how close,
+somehow the nature of both particles
+changes.
+We'll come back to that in a second
+because that's quite a big thing to
+accept. But he showed that if that's
+true, if we can find particles with that
+property, then it's possible to encode
+any quantum calculation you would like
+to run on your quantum computer simply
+by taking sets of these particles and
+moving them around each other in the
+right sequence.
+So the sequence depends on which
+calculation you'd like to do. It's a
+very profound idea. We call this
+topological quantum computation and
+that's the the root to quantum
+computation I'm I'm advocating tonight.
+Now, I should say that Herbertsmithite
+has many of the properties we would like
+this uh crystal that we're looking for
+to have. It doesn't have all of them. In
+particular, the spinons behave in this
+mysterious way. way. We call particles
+that have that property anyons, by the
+way. And these spinons are a form of
+anyon. But actually, and and in
+principle, you could do certain quantum
+computations with the the spinons in
+Herbert Smithite along with other
+properties of the material.
+However, if you want to run any quantum
+calculation you like, that's what you
+would call a universal quantum computer,
+something that can run any program. And
+for that, you need a special type of
+anyon that we don't think lives in here.
+It's called a non-Abelian anyon, but
+don't worry about the name.
+So let me try and motivate Kitaev's idea
+because it is very profound. Let me get
+rid of those.
+We'll reset my little uh demonstration
+here. Okay.
+So,
+What you saw what I did a minute ago, we
+created a pair of particles by putting a
+bit of energy in there. We broke some
+entanglement, we made some particles.
+You can move them around and you could
+bring them back and they will annihilate
+again like that.
+This is a well-established property of
+particles. This is Einstein's equals mc
+squared. If you put energy into a region
+of space, you can create particles and
+you can annihilate a particle with its
+antiparticle and get them back to pure
+energy.
+So Kitaev's idea is that if we have this
+other type of particle, we can create a
+pair, create another pair, and we bring
+one into the middle like this. And then
+we take another and we pass it around
+the outside.
+It doesn't matter how close it went. And
+at the end of that process, these will
+refuse to annihilate like that. Okay?
+All right. That's this idea.
+Let me try and motivate how this could
+have anything to do with quantum
+computation.
+So we're going to take a look at the
+history of the particles. So in the
+first case, I'll create a pair and
+create another pair.
+I'll move this one apart and back
+together and they annihilate. Same over
+here. Now I do the second process.
+I move this one into the middle.
+And I'm going to grab that one and send
+it around the outside.
+This is a bit like that game where you
+you have to move the thing along a wire
+and not set off the buzzer.
+I'll bring it over there.
+And now they don't want to annihilate.
+Okay. But take a look at their
+histories. In the first case, I've got
+two um unlinked rings. What's happened
+in the second case is that the histories
+have become entangled.
+Now they've become kind of
+metaphorically entangled like two bits
+of string that I I can't pull them
+through each other. But in fact, their
+histories are also quantum entangled.
+They really have become entangled in the
+quantum sense.
+And so Kitaev's idea basically is that
+you try and bring two of these
+particles, these non-Abelian anyons
+together, and if they annihilate, we
+could say that's like a zero. And if
+they refuse to annihilate, that's like a
+one.
+And now you braid them around each other
+and you can do this process of of
+carrying out your quantum calculation
+and then at the end you try and bring
+them together and you see if they're a
+zero or a one.
+And the fact that they have more
+computational power than you would have
+naturally expected, perhaps you can
+motivate that by thinking about uh if we
+look at their histories, well, they
+somehow have a memory of where they've
+been, right?
+And they need to know if something's
+passed around the outside or not. And if
+you've endowed a particle with a memory,
+then you can maybe see how it starts to
+get more ability to do computations.
+It is quite mysterious, you know, it's
+it's quantum entanglement. It's a
+mysterious thing. I do have a kind of
+classical analogy to try and help
+picture how this could possibly be the
+case.
+So I create my pair of spin-ons. One's
+going to spin up and one will be spin
+down. So we literally, you know, there's
+a little analogy for spin where we
+literally think of a particle spinning.
+Okay, so if my right hand is spinning
+like this, then my thumb is up. If my
+left hand is spinning in the opposite
+sense, then my thumb would also be up
+because my hands have different
+orientations.
+So I create my pair of particles.
+They're spinning oppositely. My thumbs
+are both up. I can move them around. I
+bring them back and they're both
+pointing in the same direction, so I can
+annihilate them again. How could it be
+otherwise? But in fact, it can be
+otherwise because I can create a pair of
+particles like this.
+I can move them up here, down to the
+side, and back to the front. And at the
+end of that process, they're now
+pointing oppositely. At no point did I
+obviously rotate my my thumb. I kept it
+pointing in the same direction. Let me
+show you again. So in the first case, I
+create them, I move them around, I bring
+them back, and they're still pointing
+the same direction, so they can
+disappear. In the second case, I bring
+them up, out to the side, back to the
+front, and they're not pointing the same
+direction anymore.
+Is it a weird property of my thumbs? No.
+[laughter]
+It's not. It's a weird property of
+spheres, if anything. So there's my
+thumb. Uh it's the the little pink
+arrow. And I take it on this journey. I
+take it up to the North Pole, down to
+the side, and back to the front. And at
+the end of that process, it's rotated
+through 90 degrees.
+At no point does it obviously turn.
+So what's happening here is the path it
+takes is detecting the curvature of the
+sphere. Another way to see it is to see
+that I've drawn a triangle there, and
+the triangle has three right angles in
+it.
+So the angles in that triangle add up to
+270 degrees. But we learn at school that
+the angles in a triangle should add up
+to 180 degrees. So that's because the
+sphere is curved.
+So in a sense, these particles, these
+anyons, when I pass one around the
+other, it's as if this particle is
+acting as a source of curvature for the
+other particle. It's as if it sees
+itself moving in a curved space because
+of the existence of the other particle.
+That's one way to think about it. Okay,
+so that's some motivation for Kitaev's
+ingenious idea, but it it it's frankly
+quite hard to understand, but it's
+subsequently been shown that you can
+calculate anything you'd like to do with
+your quantum computer simply by passing
+the right type of particle around the
+others.
+Okay. So that's the idea of quantum
+matter, and I've made a case for
+herbertsmithite being a potential
+candidate for a quantum computer. It has
+some of the properties we'd like, but
+not all. But if we can show that these
+spinons exist, these particles with
+these mysterious properties, then we're
+well on the way to achieving this future
+goal of making a quantum computer by
+growing it.
+So what are the obstacles and what have
+we what's been done recently to actually
+put us on this path? So I'm going to
+tell you now about an experiment that's
+been carried out over the past couple of
+years.
+So I had the good fortune to be involved
+as a theorist in this. I I myself am a
+theoretical physicist. That basically
+means I can't do experiments, but I work
+with people who can. So here are the uh
+the team I worked with most closely.
+Actually, I'll give you the full list of
+people at the end. But Hiroto Takahashi
+um took the measurements and uh and
+carried out the the observations. Jack
+Murphy built the experimental apparatus
+I'm going to show you in a second, which
+is really state of the art.
+And the experimental team was led by my
+friend and collaborator Seamus Davis. On
+the theory side, it was myself and my
+PhD student Ion Wurdhanan.
+And Ion did some amazing simulations
+which we'll come to shortly.
+Okay. So here's that herbertsmithite
+with its crystal structure. Let's get my
+mouse out of the way.
+So what goes wrong?
+Something always goes wrong, right?
+There's always a catch, otherwise we'd
+already have a quantum computer. So
+something's going wrong. It turns out
+that this isn't quite the crystal
+structure of herbertsmithite. It should
+be, but some of the zincs, the
+non-magnetic things, are actually
+substituted with additional coppers.
+Actually quite a lot of them are. About
+a third of them are substituted with
+coppers. So each of those new coppers
+has its own quantum spin, its own
+magnetic field.
+And it turns out that these mess up any
+signature of this quantum spin liquid.
+So I've told you a nice theoretical
+story about quantum spin liquids, but we
+need to go and verify that
+experimentally, otherwise it's not
+science.
+And all the experimental proposals we
+come up with for showing that the
+quantum spin liquid exists, they all
+seem to get messed up by the existence
+of these impurities. The magnetic fields
+of these impurity coppers end up
+dominating the signal.
+So here's the experiment that Jack
+built.
+Um we've got uh cryogenics over here. So
+this is cooling these crystals down to
+incredibly low temperatures. We'll go to
+them in a second. And then over here, we
+have vibrational isolation. So you see
+these big springs, it's hanging from the
+ceiling. Um in fact, it's built in a uh
+they have a kind of state of the art lab
+where it's really vibrationally
+isolated, so if cars go past, there's
+the effect of that is really minimized.
+They took a number of measurements uh
+with a number of different experimental
+approaches. I'm only going to tell you
+about one of them tonight. The one I'll
+tell you about is magnetic
+susceptibility.
+So susceptibility is the idea that if I
+apply a magnetic field to a material,
+the material can become magnetized
+itself.
+It's like the idea of taking a needle
+and rubbing a magnet along it and the
+needle becomes magnetized. The
+susceptibility is how magnetic it
+becomes when you apply a given field.
+And the simplest explanation uh sorry,
+expectation for what will happen to a
+material is what's called Curie's law.
+And that is that the susceptibility is
+inversely proportional to the
+temperature.
+So as you cool something down, it
+becomes more susceptible to having to
+becoming magnetized in a given magnetic
+field.
+What happened to herbertsmithite?
+Well here are the data points. They lie
+exactly on top of the Curie's law
+prediction.
+Now this is incredibly boring. Curie's
+law says that it it applies when the
+things that are being magnetized, the
+individual spins, are not talking to
+each other. They're behaving totally
+independently. They're independently
+responding to the external field.
+Nothing interesting is happening. And
+you see that the data points lie exactly
+on that curve. Now if that were the end
+of the story, uh I probably wouldn't be
+telling it.
+That's what people had seen before. You
+can look at the uh the magnitude of the
+susceptibility and from that you can
+work out how many spins are involved and
+it turns out to exactly match the number
+of defects in herbertsmithite. So the
+entire signal is coming from the defects
+and we don't see anything coming from
+the quantum spin liquid. So it seems
+like a bit of a washout. However, at
+this point something very mysterious
+happened. This the following had never
+been predicted by any theorist and it
+had never been observed before in any
+experiment. They cooled down to an even
+lower temperature and suddenly the
+behavior changed. We got this very sharp
+cusp and the um the signal came back
+down again.
+So it's worth emphasizing first that
+these temperatures are incredibly low.
+These are in milliKelvin. So one
+milliKelvin is one thousandth of a
+degree centigrade above absolute zero.
+So if you go off into the middle of
+space, far away from stars and things,
+you're not actually at absolute zero.
+You're at something like 2,700
+milliKelvin. So you're actually off the
+top of the scale here.
+So we're already cooling down to colder
+than the universe itself using Jack's
+apparatus. And then it cooled down even
+further and something dramatic happens.
+There's a a sharp cusp and then the
+susceptibility comes back down. So
+something is happening at 260
+milliKelvin. So Sheamus came to me and
+he said, what's happening? And more
+importantly, can it tell us anything
+about the quantum spin liquid?
+So that second point was a really
+profound idea
+because he's then kind of recasting
+this. He's saying, okay, rather than
+think of these things as impurities that
+are getting in the way of the signal,
+can we look at their behaviors and from
+the behavior deduce something about the
+thing we actually care about?
+So what is happening? Well,
+Curie's law applied when things weren't
+talking to each other. So what's
+happening is that these things are
+talking to each other. They're
+interacting somehow.
+And these interactions actually, if you
+study these things a lot, you learn that
+this particular shape tells you that
+these are undergoing what is called spin
+freezing. So it's as if they're they're
+flipping around essentially randomly
+because of the effects of temperature.
+It's like people dancing in a room, but
+then at some point when somebody claps
+their hands, everyone's going to freeze
+in place into whatever position they
+just happen to be in at that moment. And
+that's what these do. They're moving
+around kind of randomly and then
+suddenly at 260 milliKelvin, they freeze
+on the spot.
+That's what that shape is telling us.
+But why? And does it tell us anything
+about the quantum spin liquid?
+Okay. Um, so here's a kind of
+demonstration of of the idea we ended up
+coming up with.
+So these are the impurities again, these
+things in pink.
+I've shown the quantum spin liquid as
+this kind of ghostly purple thing, and
+I've got two impurities sat there. So in
+our model we came up with as theorists,
+each of the impurities couples to the
+three coppers in the plane that are
+nearest to it. And the ones in the plane
+are part of the quantum spin liquid.
+And so then the idea is that when one of
+these things flips, it couples to the
+three spins nearest to it, and then they
+send out um a kind of disturbance in the
+quantum fluid, in the quantum spin
+liquid.
+And that disturbance is felt by the
+other uh impurities.
+So this is what's mediating the signal
+between them, the quantum spin liquid
+itself.
+That was our idea.
+Now I have um an analogy for this, a
+kind of classical analogy that I can
+show you. I like to give classical
+analogies because at the end of the day,
+you know, quantum mechanics is deeply
+mysterious, but often, you know, the
+world is just that mysterious and you
+can find examples that are more familiar
+that are also mysterious.
+So I've got a demonstration for you
+here. Um could we have a camera showing
+us the front here? That's perfect.
+Actually, I'll get this one out of the
+way at this point. Now, I've got two
+metronomes here, and I think you
+probably know where this is going, and
+you're partly right.
+You've probably seen this on YouTube, I
+imagine, or you've seen it performed
+before. I have two metronomes and I'm
+going to stick them on this um board
+here, which is free to move. I'm going
+to set them going with slightly
+different phases so that they're not
+moving perfectly together. And the
+board, they're going to uh the board is
+going to wobble a little bit. It's going
+to mediate an interaction between them,
+and then they're going to lock together
+so that they move together. That's the
+bit you'll probably have seen before.
+Then I'm going to add something and
+hopefully it's going to do something you
+haven't seen before. All right. So let's
+give it a go.
+And I'm going to warn you from the start
+that I am a theorist, which
+defines defines me as someone who can't
+do experiments, but I'm going to try it.
+All right. So I'm going to try and set
+them off with different angles, and they
+should hopefully lock in fairly quickly.
+Ah, there we go. All right. I had to
+stop it rolling off the edge. Oh dear.
+Let's bring you back you roll away.
+Okay.
+Ah, we got it. There we go. Okay. They
+are locked together. We agree.
+All right, good. Now what watch what
+happens when I add some mass.
+Or rather what doesn't happen because uh
+I'm doing it live.
+Are you going to go?
+You can start to hear the clicking
+separately.
+They're doing a remarkable balancing act
+if you look at what they're doing
+underneath.
+So they're going separate and with a
+little bit of time.
+If you're watching it on YouTube, you
+can fast forward at this point.
+If they do, well they uh we're getting
+there. We're getting there. Here we go.
+Yes. They've done it. They're going
+oppositely to each other.
+And they should then lock in. They've
+done it, haven't they? Look at that.
+Yes.
+[applause]
+I've not seen that one done. If you
+watch um some of these YouTube videos or
+you've heard it explained, you'll hear
+that uh this was this effect was
+observed by Christiaan Huygens who
+invented the um the pendulum clock.
+And he noticed that the that they uh go
+in sync with each other. They they
+synchronize up. That's what you're told
+and you're shown a video of that
+happening. But in fact, if you read what
+Huygens wrote, he didn't see that at
+all. He actually sees them go oppositely
+to each other. And so I thought, well,
+that's not what's happening in these
+videos. So I did some reading and and
+looking into it and it turns out that it
+depends on the mass of the platform. So
+if the platform is light, it's you have
+to get just the right one. Then the the
+metronomes move one way and they push
+the platform the other way and vice
+versa. If you make the platform heavier,
+then the platform doesn't want to move
+and these things can't push it. So but
+they work out that they can go
+oppositely to each other and then they
+don't move it very much.
+Um and and then they can find another
+stable equilibrium that way. But I've
+not seen it switched before, so
+hopefully that was new for you. Okay, so
+this is then an analogy for what we're
+going to try and do in Herbert Smith. So
+the metronomes are like the impurities.
+They're the things we can see. A signal
+is being mediated between them, in this
+case by the platform, in our case by the
+quantum spin liquid. That's the thing we
+can't see. Imagine you couldn't see the
+platform. Well, you can and you want to
+know about the platform. You can deduce
+properties of the platform by looking at
+the metronomes because if the metronomes
+are moving together, that means the
+platform is light and free to move. If
+the metronomes are moving oppositely,
+then the platform must be heavy. Okay?
+So we can deduce properties of the thing
+we're not see using the things we can.
+So
+did it work? We came up with this
+theory. We did the quantum mechanical
+calculations to work out what will
+happen if you couple to impurities
+through a quantum spin liquid.
+And we found the following. Here are the
+results of ion's simulation. So they
+started cooling it down and you see it
+heading up. It's obeying Curie's law.
+It's actually a slightly different slope
+to the other one. I mean, our simulation
+is much smaller than the experiment, for
+example. These we understood that it was
+going to do that. And we started taking
+more data points around the cusp. It
+carried on through and didn't anything
+and we thought, oh no, it's not working.
+But then at a lower temperature, it kind
+of came back down and it was worked out.
+So we did get the cusp. We got the thing
+nobody had predicted before, but with
+hindsight, we were able to come up with
+the model that came up with it.
+I can't show you ion simulation, but I
+can show you a simulation of ion
+simulation made for us
+made for us by my helpful assistant
+Claude. Um so what we have here, each of
+these things is one of these witnesses,
+okay? Or sorry, it's one of these
+impurities. And I should say at the
+point where Sheamus proposed that the
+impurities could tell us about the thing
+we were looking for, he started calling
+them witnesses rather than impurities,
+right? Because impurity sounds negative,
+but actually they're our friend. They're
+telling us about the thing we want to
+know about. So here's the couplings
+between each of those impurities or
+witnesses and its nearby spins. You
+can't see the quantum spin liquid.
+That's, you know, invisible to the
+experiment.
+And I've got a temperature gauge over
+here. I'm going to bring it down. So we
+start bringing the temperature down and
+they they they're slowly shaking less
+and less. And then when we hit this
+special temperature, they freeze. Now,
+in particular, what's happened is that
+they've stopped doing 360 spins. If I
+bring it down to very low temperature,
+they basically freeze completely into
+place. They're frozen to whatever they
+were doing at 260.
+Actually, in our model, it came in a a
+little bit lower than that temperature.
+Okay? So in terms of susceptibility, I'm
+going to heat it up again.
+Well, it's becoming more susceptible to
+the magnetic field because it's able to
+jiggle a little bit more. So they're a
+little bit more able to move in response
+to the applied field. But then when I
+hit that special temperature,
+if Claude's calculations are correct,
+when we hit that special temperature,
+we're going to see them start to unbind
+and they start to do 360s. You'll see
+them occasionally. When I bring it up to
+higher temperature, you really see them
+whizzing around. So the susceptibility
+is maximum at that temperature because
+uh if I were to apply a field, I can get
+them to it's kind of a sweet spot now. I
+I'm getting them to respond. When I go
+to even higher fields, sorry, even
+higher temperatures, they become less
+susceptible to the field uh because
+they're kind of moving randomly now
+because of the effects of temperature.
+Okay? So at high temperatures, they're
+just kind of doing their random thing. I
+cool down. They freeze at this special
+temperature. And once they freeze, they
+start to become less susceptible because
+now they're locked together in whatever
+configuration they found themselves in.
+Okay.
+So that was the experiment and our
+theoretical explanation of it.
+But let's let's take a look. What was
+the thing we wanted to do? So we started
+with the dawn of computers and saying
+computers became these small powerful
+things because we understood this new
+state of matter. It's in silicon, the
+semiconductor. We wanted a silicon for
+the 21st century and I've argued that
+Herbert Smithite has some of the
+properties, although not all. And in
+particular, it has these mysterious
+spin-ons, these emergent particles
+within it.
+Does the experiment show evidence for
+those? That's what we'd really like.
+Well, yes, it
+because the impurities are coupled to
+each other. Something is mediating a
+signal between them. It's a quantum spin
+liquid, but quantum mechanics should
+describe the world in terms of
+particles. So what particle is mediating
+that interaction? Well, the only
+particles inside any solid like that
+you'd say are electrons, protons, and
+neutrons. But the protons and neutrons
+aren't doing very much. They're just sat
+in nuclei. So you'd normally think it's
+the electrons doing it. But the thing is
+that herbertsmithite is an incredibly
+good insulator. It's actually probably a
+better insulator than rubber. So it just
+doesn't conduct electricity, and it
+doesn't have any electrons free to carry
+information between impurities.
+So what is carrying the information?
+What quantum particle is mediating the
+interaction? Well, we're led to the
+conclusion that it's the spinons. It's
+exactly the particles that we wanted um
+for these for this mysterious property
+of passing things around one another uh
+that Kitaev taught us can be used to
+encode quantum computation.
+Okay. So is it proof of spinons? Well,
+no. I mean, you can't rule out the
+possibility that it's something else. Um
+what we I can say we did is we tried a
+huge number of models before we came up
+with this, and none of them worked. The
+only ones that worked uh had the quantum
+spin liquid and had the interactions
+mediated by spinons. Although we can
+never rule out the possibility that
+there's just something else that could
+do even better. But there are a range of
+experiments here and um it explained all
+of them very nicely and and that tends
+to give you some confidence in your
+theory.
+So that's that's it. But where are we
+going from here? We've found some
+evidence for the spinons for the quantum
+spin liquid in herbertsmithite in
+particular. What are the next steps?
+In particular, we've got a time machine.
+We don't need it for this, but let's
+take a step now 20 minutes into the
+future. Where where are we going
+immediately from this point?
+And the the next steps are already being
+undertaken in fact. So this picture was
+made by my uh friend and collaborator
+Sean Giblin in Cardiff. So he's built
+now uh a device called an electron spin
+resonance device. And this is a a kind
+of schematic of it. So you put the
+herbertsmithite in the middle of that,
+and you can tune a magnetic field to the
+resonant frequency so that you can uh
+directly interact with individual
+witnesses or as we used to be called
+impurities.
+So we can now, rather than measure the
+collective response of these things, in
+principle, he can tune to an individual
+one and maybe even able to flip it from
+a one to a zero. And then we can really
+see the effect if I do this over here,
+and I can see the effect propagate out.
+So that's what we're going to need if
+we're going to get on this timeline
+towards our quantum computer. We're
+going to need to be able to actually
+manipulate the individual qubits. So
+this is now an experiment that Sean's
+made subsequent to our previous one.
+So that's it for the talk. If you've
+enjoyed this uh discussion of emergent
+particles, there's plenty more of those
+in my book, The Magic of Matter. Uh the
+US version is called The Magic of
+Physics. It's uh actually the same book
+with a different cover, so don't buy two
+copies of it.
+Or do, if you uh prefer.
+Uh [laughter] I'd like to thank Aaron
+Breidenbach for finding the naturally
+occurring crystals of herbertsmithite,
+and my wife Beatrice Scarpa for a huge
+amount of help in preparing this talk.
+And you can see the title of the paper
+up there and the full list of
+collaborators who were involved. It was
+published just a couple of months ago in
+Nature Physics. So with that, I will
+thank you all very much for your time.
+[applause]
