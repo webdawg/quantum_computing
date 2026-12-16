@@ -1,0 +1,193 @@
+# Earth-scale quantum computer
+
+## 1. Project premise
+
+Explore whether a quantum computer could be grown or assembled at planetary scale: a distributed quantum-matter substrate coupled to photonic control systems and ionic devices.
+
+The initial working hypothesis is:
+
+> **Herbertsmithite or a successor quantum-spin material provides a dense, addressable quantum substrate; photonic systems provide control and measurement; ionic devices provide local interface, routing, memory, and classical support.**
+
+The phrase **"the size of the Earth"** is an architectural scale target, not a claim that a single coherent quantum state can span the planet. The design must distinguish:
+
+- one fault-tolerant quantum computer;
+- a tightly coupled quantum-computing network;
+- a planetary distributed system containing many independent quantum modules.
+
+Those are materially different engineering problems.
+
+## 2. Starting point from the source talk
+
+The source talk introduces herbertsmithite as a possible quantum-matter platform. Its copper ions carry quantum spins, while zinc layers separate copper-ion planes. The talk discusses frustrated magnetic geometry, entanglement, spin liquids, defects, and the challenge of manipulating individual qubits rather than merely measuring a collective response.
+
+The talk does **not** establish this project's proposed Earth-scale architecture, trillion-input optical control system, or ionic-device interface. Those are new project hypotheses and must be tested independently.
+
+See [`docs/VIDEO_NOTES.md`](docs/VIDEO_NOTES.md) for the source link and transcript-derived notes.
+
+## 3. Proposed system layers
+
+### 3.1 Quantum substrate
+
+Candidate: herbertsmithite or an engineered analogue of its copper-spin structure.
+
+Required properties:
+
+- reproducible crystal growth or fabrication;
+- controllable spin Hamiltonian;
+- individually addressable or locally addressable quantum degrees of freedom;
+- long enough coherence and relaxation times for useful operations;
+- a demonstrated measurement channel;
+- defect and impurity densities low enough for the selected error-correction code;
+- integration with optical, microwave, magnetic, or electrical control.
+
+The current source material identifies substantial obstacles, including copper substitutions in nominally non-magnetic zinc sites. Material purity and defect control are therefore first-order architecture constraints, not manufacturing details to defer.
+
+### 3.2 Photonic control fabric
+
+Working hypothesis: an extremely large optical-control fabric can distribute laser inputs to quantum and ionic devices through hierarchical addressing rather than one independent laser per qubit.
+
+The phrase **"trillions of laser inputs"** is intentionally provisional. The architecture must compare:
+
+1. one laser per control channel;
+2. wavelength-division multiplexing;
+3. spatial-light-modulator or metasurface addressing;
+4. integrated photonic waveguides and resonators;
+5. optical switching trees;
+6. shared local oscillators with cryogenic or room-temperature modulators.
+
+A design with a trillion logical control channels is not automatically a design requiring a trillion physically independent lasers. The bill of materials, optical power, heat load, crosstalk, calibration burden, and failure containment must be modeled explicitly.
+
+### 3.3 Ionic devices
+
+The initial project proposal uses **ionic devices** as the local transduction and control layer between photonics, materials, and classical electronics. This term must be defined experimentally. Candidate meanings include:
+
+- ion-trap or trapped-ion elements;
+- solid-state ionic conductors or memristive devices;
+- electrochemical control elements;
+- ion-sensitive or ionically gated spin devices;
+- ionic routing, sensing, or adaptive calibration elements.
+
+No single one of these should be assumed. The first milestone is a taxonomy and a comparison against photonic, electronic, microwave, and magnetic control approaches.
+
+### 3.4 Classical coordination and fault management
+
+A planetary-scale system requires a classical control plane for:
+
+- calibration and drift tracking;
+- syndrome extraction and decoding;
+- timing distribution;
+- optical and cryogenic resource allocation;
+- device health monitoring;
+- fault isolation and graceful degradation;
+- secure software and firmware updates.
+
+The classical network must not be confused with the quantum computational fabric. Earth-scale physical extent creates latency, synchronization, and availability boundaries. A globally distributed system will require locality-aware computation and asynchronous coordination.
+
+## 4. Fundamental constraints
+
+### 4.1 Causality and latency
+
+Signals cannot coordinate distant qubits instantaneously. At planetary distances, propagation time is milliseconds to hundreds of milliseconds depending on path and medium. The design must specify which operations are local, which require classical communication, and which are impossible within a target error-correction cycle.
+
+### 4.2 Thermal and power budget
+
+For every scale estimate, track:
+
+- optical input power;
+- absorption and scattering losses;
+- cryogenic cooling power;
+- heat conducted through fibers, wiring, and supports;
+- ionic-device drive power;
+- classical decoding and networking power;
+- maintenance and redundancy overhead.
+
+A device count without a thermal budget is not an architecture.
+
+### 4.3 Error correction
+
+The specification must select candidate codes and map them to the physical interaction graph. It must quantify:
+
+- physical error rates;
+- measurement fidelity;
+- leakage and correlated errors;
+- crosstalk from neighboring optical channels;
+- defect-induced errors;
+- decoder latency;
+- logical error rate at the target scale.
+
+Herbertsmithite's collective quantum behavior is not by itself evidence that it can implement a universal, fault-tolerant quantum computer.
+
+### 4.4 Addressability and observability
+
+The system must demonstrate a path from a requested logical operation to:
+
+1. a selected physical degree of freedom;
+2. a calibrated control pulse or ionic action;
+3. a measurement result;
+4. an error estimate;
+5. a repeatable logical operation.
+
+The first decisive experiment is not building a large crystal. It is controlled, repeatable single-site or small-cluster manipulation with a measured error model.
+
+## 5. Research milestones
+
+### M0 — terminology and literature baseline
+
+- Define "ionic device," "laser input," "quantum module," and "Earth-scale."
+- Build a source table separating demonstrated results, theoretical proposals, and project speculation.
+- Record the relevant herbertsmithite composition, defect mechanisms, and experimental limitations.
+
+### M1 — material and qubit characterization
+
+- Obtain or synthesize a reproducible herbertsmithite sample or controlled analogue.
+- Characterize impurity and substitution levels.
+- Measure spin response over the required temperature and field ranges.
+- Demonstrate a calibrated local control and readout experiment.
+
+### M2 — photonic/ionic transduction
+
+- Select at least two candidate ionic-device classes.
+- Demonstrate optical-to-ionic and ionic-to-spin coupling, or prove why a different transducer is required.
+- Measure crosstalk, latency, energy per operation, and thermal load.
+
+### M3 — small fault-tolerant tile
+
+- Define a physical interaction graph and error-correction code.
+- Build a small tile with replicated control channels.
+- Demonstrate randomized benchmarking, measurement fidelity, and a complete error budget.
+
+### M4 — hierarchical scaling
+
+- Replace independent controls with multiplexed photonic control.
+- Demonstrate calibration and fault isolation across at least three hierarchy levels.
+- Validate that scaling improves total system cost and heat load rather than merely moving complexity into the control plane.
+
+### M5 — distributed planetary architecture model
+
+- Simulate module placement, interconnects, timing, maintenance, and network partitions.
+- Establish which computations remain local and which cross geographic boundaries.
+- Produce a power, cooling, latency, materials, and repairability budget.
+
+## 6. Immediate open questions
+
+1. What exact physical meaning does "ionic device" have in this project?
+2. Are the qubits copper spins, emergent spinons, trapped ions, or a hybrid?
+3. What control frequency and field regime are required for individual operations?
+4. Can optical control reach the relevant degrees of freedom without destroying coherence?
+5. What does a "laser input" count: an independent source, modulator, wavelength, waveguide, or addressable channel?
+6. What error-correction code matches the material's actual interaction graph?
+7. Is Earth-scale computation one coherent machine, a network of modules, or an Earth-sized support/control system?
+8. What is the smallest experiment that could falsify the central herbertsmithite-control hypothesis?
+
+## 7. Non-claims
+
+This repository does not currently claim that:
+
+- herbertsmithite is a working universal quantum computer;
+- herbertsmithite can support trillion-scale addressability;
+- ionic devices can control herbertsmithite spins;
+- an Earth-sized coherent quantum state is physically or technologically feasible;
+- a trillion-laser architecture is necessary;
+- the source video proposes this complete architecture.
+
+These are research questions. The project should prefer falsifiable experiments and quantitative budgets over scale rhetoric.
