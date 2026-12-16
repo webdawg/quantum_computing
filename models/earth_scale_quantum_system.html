@@ -20,6 +20,7 @@
     #info .tag { color: #75e7bd; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     #close-info { position: absolute; right: 9px; top: 7px; border: 0; background: transparent; color: #b9cbea; font-size: 20px; cursor: pointer; }
     #scene.clickable { cursor: pointer; }
+    #reset-view { position: fixed; z-index: 3; left: 16px; bottom: 14px; border: 1px solid #5e83b5; border-radius: 6px; padding: 7px 10px; color: #e8f1ff; background: rgba(5,8,18,.9); cursor: pointer; }
   </style>
 </head>
 <body>
@@ -27,6 +28,7 @@
 <div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Herbertsmithite-inspired quantum-matter control → photonic splitting → 200,000 conceptual ionic laser chambers → crystal-terminated fiber telescope receiver.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p>Drag to orbit · wheel to zoom · right-drag to pan</p></div>
 <div id="legend"><div><span class="swatch" style="background:#62ffad"></span>quantum material / crystal</div><div><span class="swatch" style="background:#40bfff"></span>controlled light path</div><div><span class="swatch" style="background:#ffb642"></span>ionic laser chambers</div><div><span class="swatch" style="background:#ff5f8f"></span>fiber receiver / telescope</div><div style="margin-top:6px;color:#b9cbea">Click a component to inspect it</div></div>
 <div id="info"><button id="close-info" aria-label="Close information panel">×</button><div class="tag">component information</div><h2 id="info-title"></h2><p id="info-body"></p><p id="info-status"></p></div>
+<button id="reset-view" type="button">Reset view</button>
 <script type="importmap">
 {
   "imports": {
@@ -53,7 +55,9 @@ const info=document.querySelector('#info'), infoTitle=document.querySelector('#i
 function interactive(object, title, body, status='Conceptual / unvalidated') { object.userData.info={title,body,status}; selectable.push(object); return object; }
 function showInfo(data) { infoTitle.textContent=data.title; infoBody.textContent=data.body; infoStatus.textContent='Status: '+data.status; info.classList.add('visible'); }
 document.querySelector('#close-info').addEventListener('click',()=>info.classList.remove('visible'));
-const controls = new OrbitControls(camera, labels.domElement); controls.target.set(0, 2, 0); controls.enableDamping = true;
+const controls = new OrbitControls(camera, canvas); controls.target.set(0, 2, 0); controls.enableDamping = true; controls.enablePan = true; controls.minDistance = 18; controls.maxDistance = 180;
+const initialCamera = camera.position.clone(), initialTarget = controls.target.clone();
+document.querySelector('#reset-view').addEventListener('click',()=>{ camera.position.copy(initialCamera); controls.target.copy(initialTarget); controls.update(); info.classList.remove('visible'); });
 scene.add(new THREE.HemisphereLight(0x9fc7ff, 0x080914, 2.1));
 const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(-20, 45, 30); scene.add(key);
 const grid = new THREE.GridHelper(150, 30, 0x193252, 0x0d1b31); grid.position.y = -8; scene.add(grid);
