@@ -177,9 +177,9 @@ for(let i=0;i<16;i++){ const y=-5.8+i*.78,z=-3+i*.4; glowBeam(new THREE.Vector3(
 const experimentNames=['Experiment A','Experiment B','Experiment C','Experiment D'];
 for(let i=0;i<4;i++) {
   const y=bundleYs[i];
-  const station=interactive(box([2.4,1.4,1.8],new THREE.Vector3(53,y,0),mats.dark),experimentNames[i], 'A separate experiment receiving light through a crystal-coupled fiber from the Rubin Observatory-inspired collector. The experiment type is intentionally left open for the research program.', 'Conceptual destination');
+  const station=interactive(box([2.4,1.4,1.8],new THREE.Vector3(53,y,0),mats.dark),experimentNames[i], 'A separate starlight experiment receiving crystal-captured light through a fiber from the Rubin Observatory-inspired collector. It records input state when available, ionic compute state, and output state, while preserving raw and intermediate measurements for later interpretation.', 'Conceptual data-collection destination');
   tube([new THREE.Vector3(40.3,0,0),new THREE.Vector3(46,y*.55,0),new THREE.Vector3(51.7,y,0)],.06,fiberMats[i]);
-  const crystal=interactive(new THREE.Mesh(new THREE.OctahedronGeometry(.22,0),mats.green), 'Experiment crystal coupler', 'This crystal marks the fiber input to '+experimentNames[i]+'. It captures or couples the light into the experiment-specific apparatus.', 'Conceptual fiber endpoint'); crystal.position.set(51.7,y,0); scene.add(crystal);
+  const crystal=interactive(new THREE.Mesh(new THREE.OctahedronGeometry(.22,0),mats.green), 'Experiment crystal coupler', 'This crystal marks the fiber input to '+experimentNames[i]+'. It captures or couples the light into the experiment-specific apparatus, where the input-state, ionic-compute-state, and output-state record can be collected.', 'Conceptual fiber endpoint'); crystal.position.set(51.7,y,0); scene.add(crystal);
   label(experimentNames[i],new THREE.Vector3(53,y+1.2,0),'#ffadc6');
 }
 // scale labels and annotation arrows

@@ -116,7 +116,23 @@ A planetary-scale system requires a classical control plane for:
 
 The classical network must not be confused with the quantum computational fabric. Earth-scale physical extent creates latency, synchronization, and availability boundaries. A globally distributed system will require locality-aware computation and asynchronous coordination.
 
-## 4. Fundamental constraints
+## 4. Experiment data and interpretation
+
+The experiment takes starlight as its input and records the stream at every available stage. Each record must preserve the full chain:
+
+```text
+input state → optical/material observations → Hollow Core Fiber → unknown layers → ionic compute state → output state
+```
+
+The three required top-level state groups are:
+
+- **input state** — source direction, timing, spectrum, intensity, polarization, phase/coherence where measurable, spatial and angular structure, correlations, and instrument conditions;
+- **ionic compute state** — active chambers, addressing, control waveforms, fields, temperatures, operations, health data, pre-state, post-state, and error estimates;
+- **output state** — raw and transformed signals, classified features, candidate interpretations, uncertainty, and artifact references.
+
+The raw and intermediate measurements must be retained. Interpretation comes afterward. The complete field list and record structure are in [`EXPERIMENT-DATA.md`](EXPERIMENT-DATA.md).
+
+## 5. Fundamental constraints
 
 ### 4.1 Causality and latency
 
@@ -162,7 +178,7 @@ The system must demonstrate a path from a requested logical operation to:
 
 The first decisive experiment is not building an Earth-scale array. It is a controlled, repeatable optical test of a small herbertsmithite element or array tile: illuminate it from multiple angles, measure the reflected/split output channels, and quantify wavelength, polarization, phase, angular acceptance, loss, crosstalk, and stability.
 
-## 5. Research milestones
+## 6. Research milestones
 
 ### M0 — terminology and literature baseline
 
@@ -201,7 +217,7 @@ The first decisive experiment is not building an Earth-scale array. It is a cont
 - Establish which computations remain local and which cross geographic boundaries.
 - Produce a power, cooling, latency, materials, and repairability budget.
 
-## 6. Immediate open questions
+## 7. Immediate open questions
 
 1. What exact optical mechanism makes herbertsmithite the mirror?
 2. What does "from any direction" mean quantitatively: solid angle, numerical aperture, or angular tolerance?
@@ -214,7 +230,7 @@ The first decisive experiment is not building an Earth-scale array. It is a cont
 9. Is Earth-scale computation one coherent machine, a network of modules, or an Earth-sized support/control system?
 10. What is the smallest multi-angle herbertsmithite-mirror experiment that could falsify the central mirror hypothesis?
 
-## 7. Non-claims
+## 8. Non-claims
 
 This repository does not currently claim that:
 
