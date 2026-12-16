@@ -28,9 +28,13 @@ See [`docs/VIDEO_NOTES.md`](docs/VIDEO_NOTES.md) for the source link and transcr
 
 ## 3. Proposed system layers
 
-### 3.1 Herbertsmithite optical mirror array
+### 3.1 Fabricated elemental layer and herbertsmithite optical mirror array
 
-Primary role in this architecture: an array of herbertsmithite-based optical elements forming part of the input and routing factor.
+Before the herbertsmithite mirror is an explicitly fabricated layer. Its element or elemental composition is currently **unknown**. The layer is included to show fabrication provenance: the mirror is part of a manufactured stack, not an unexplained raw object.
+
+The fabrication record for this layer must eventually include its element/composition, deposition or growth method, thickness, lattice relationship, surface treatment, defects, and interface with herbertsmithite. Until those are known, the model must label it `ELEMENT UNKNOWN` rather than inventing a material.
+
+Primary role of the herbertsmithite layer in this architecture: an array of optical mirror elements forming part of the input and routing factor.
 
 The target concept is a giant array of herbertsmithite mirrors that can accept incident light over many directions and reflect it into the next fabricated layer. The phrase **"from any direction"** is a design target for wide-angle or multi-angle acceptance; it is not yet a demonstrated material property.
 

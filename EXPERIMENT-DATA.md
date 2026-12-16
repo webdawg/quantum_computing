@@ -79,7 +79,7 @@ input_state:
 
 processing_stages:
   - stage_id: string
-    stage_type: herbertsmithite_mirror | hollow_core_fiber | unknown_layer | ionic_chamber | experiment_interface | other
+    stage_type: fabricated_elemental_layer | herbertsmithite_mirror | hollow_core_fiber | unknown_layer | ionic_chamber | experiment_interface | other
     timestamp_start_utc: timestamp
     timestamp_end_utc: timestamp
     measured_input: data | unknown

@@ -27,7 +27,7 @@
 </head>
 <body>
 <canvas id="scene"></canvas>
-<div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Multi-angle optical input → giant herbertsmithite mirror array → unknown layered overlays → 200,000 conceptual ionic laser chambers → crystal-terminated fiber telescope receiver.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p><b>Drag directly on the model to orbit</b> · wheel to zoom · right-drag to pan</p></div>
+<div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Multi-angle optical input → fabricated elemental layer → giant herbertsmithite mirror array → unknown layered overlays → 200,000 conceptual ionic laser chambers → crystal-terminated fiber experiment fibers.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p><b>Drag directly on the model to orbit</b> · wheel to zoom · right-drag to pan</p></div>
 <div id="legend"><div><span class="swatch" style="background:#62ffad"></span>quantum material / crystal</div><div><span class="swatch" style="background:#40bfff"></span>controlled light path</div><div><span class="swatch" style="background:#ffb642"></span>ionic laser chambers</div><div><span class="swatch" style="background:#ff5f8f"></span>fiber receiver / telescope</div><div style="margin-top:6px;color:#b9cbea">Click a component to inspect it</div></div>
 <div id="info"><button id="close-info" aria-label="Close information panel">×</button><div class="tag">component information</div><h2 id="info-title"></h2><p id="info-body"></p><p id="info-status"></p></div>
 <button id="reset-view" type="button">Reset view</button>
@@ -89,6 +89,9 @@ box([112,.25,20], new THREE.Vector3(0,-7.8,0), mats.dark);
 label('conceptual system axis', new THREE.Vector3(0,-7.2,10), '#8ca9d8');
 
 // Left: quantum matter / herbertsmithite control block
+const fabLayer=interactive(box([.45,7.8,7.8],new THREE.Vector3(-47.35,0,0),mats.pink), 'Fabricated elemental layer — element unknown', 'This layer is intentionally shown before the herbertsmithite mirror to record that the optical element came from a fabrication process. Its elemental composition, deposition method, thickness, lattice relationship, and purpose are unknown and must be measured or specified.', 'Fabrication provenance marker; element intentionally unspecified');
+label('FAB LAYER · ELEMENT UNKNOWN',new THREE.Vector3(-47.35,5.5,0),'#ff8eae');
+for(let i=0;i<6;i++) glowBeam(new THREE.Vector3(-55,-3+i*1.2,0),new THREE.Vector3(-47.6,-3+i*1.2,0),.035);
 const slab = interactive(box([10,7,7], new THREE.Vector3(-42,0,0), mats.dark), 'Herbertsmithite mirror array', 'This is the primary optical input factor in the corrected concept. Giant herbertsmithite-based arrays receive light over many angles and are hypothesized to reflect it toward unknown layers built on top. The copper-spin and zinc-spacer structure remains relevant, but this model does not assign the mirror an invented downstream function.', 'Core architectural hypothesis; wide-angle optical behavior is not established');
 slab.material = new THREE.MeshStandardMaterial({color:0x123b32, emissive:0x06261c, emissiveIntensity:.5, metalness:.15, roughness:.42});
 label('HERBERTSMITHITE MIRROR ARRAY', new THREE.Vector3(-42,5.2,0), '#62ffad');
