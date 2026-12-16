@@ -10,6 +10,10 @@
     #hud { position: fixed; z-index: 2; left: 16px; top: 14px; max-width: 390px; padding: 12px 14px; border: 1px solid #36537b; border-radius: 8px; background: rgba(5,8,18,.86); line-height: 1.35; }
     #hud h1 { margin: 0 0 6px; font-size: 17px; }
     #hud p { margin: 5px 0; font-size: 12px; color: #b9cbea; }
+    #experiment-controls { margin-top: 10px; padding-top: 9px; border-top: 1px solid #29466d; }
+    #experiment-controls button { margin: 3px 4px 0 0; border: 1px solid #5e83b5; border-radius: 5px; padding: 6px 8px; color: #e8f1ff; background: #10213a; cursor: pointer; font-size: 12px; }
+    #experiment-controls button:hover { background: #18375d; }
+    #experiment-log { margin-top: 6px; color: #8ff0c7; font-size: 11px; }
     #legend { position: fixed; z-index: 2; right: 16px; bottom: 14px; padding: 10px 12px; border: 1px solid #36537b; border-radius: 8px; background: rgba(5,8,18,.86); font-size: 12px; }
     .swatch { display:inline-block; width:10px; height:10px; margin-right:5px; border-radius:50%; }
     .label { color: #ffffff; font-size: 13px; font-weight: 600; text-shadow: 0 1px 3px #000, 0 0 5px #000; white-space: nowrap; }
@@ -27,7 +31,7 @@
 </head>
 <body>
 <canvas id="scene"></canvas>
-<div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Multi-angle optical input → fabricated elemental layer → giant herbertsmithite mirror array → unknown layered overlays → 200,000 conceptual ionic laser chambers → crystal-terminated fiber experiment fibers.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p><b>Drag directly on the model to orbit</b> · wheel to zoom · right-drag to pan</p></div>
+<div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Multi-angle optical input → fabricated elemental layer → giant herbertsmithite mirror array → unknown layered overlays → 200,000 conceptual ionic laser chambers → crystal-terminated fiber experiment fibers.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p><b>Drag directly on the model to orbit</b> · wheel to zoom · right-drag to pan</p><div id="experiment-controls"><b>Experiments</b><br><button id="add-starlight" type="button">＋ Add starlight experiment</button><button id="clear-experiments" type="button">Clear</button><div id="experiment-log">No experiment added</div></div></div>
 <div id="legend"><div><span class="swatch" style="background:#62ffad"></span>quantum material / crystal</div><div><span class="swatch" style="background:#40bfff"></span>controlled light path</div><div><span class="swatch" style="background:#ffb642"></span>ionic laser chambers</div><div><span class="swatch" style="background:#ff5f8f"></span>fiber receiver / telescope</div><div style="margin-top:6px;color:#b9cbea">Click a component to inspect it</div></div>
 <div id="info"><button id="close-info" aria-label="Close information panel">×</button><div class="tag">component information</div><h2 id="info-title"></h2><p id="info-body"></p><p id="info-status"></p></div>
 <button id="reset-view" type="button">Reset view</button>
@@ -58,6 +62,21 @@ const info=document.querySelector('#info'), infoTitle=document.querySelector('#i
 function interactive(object, title, body, status='Conceptual / unvalidated') { object.userData.info={title,body,status}; selectable.push(object); return object; }
 function showInfo(data) { infoTitle.textContent=data.title; infoBody.textContent=data.body; infoStatus.textContent='Status: '+data.status; info.classList.add('visible'); }
 document.querySelector('#close-info').addEventListener('click',()=>info.classList.remove('visible'));
+const experimentObjects=[]; let experimentCount=0;
+function addStarlightExperiment() {
+  if(experimentCount>0) return;
+  experimentCount=1;
+  const y=-6.2;
+  const input=interactive(new THREE.Mesh(new THREE.SphereGeometry(.42,12,8),mats.blue), 'INPUT: STARLIGHT', 'The first experiment begins with starlight as the input stream. Record direction, arrival time, spectrum, intensity, polarization, phase/coherence where measurable, spatial structure, angular structure, correlations, and instrument state.', 'Experiment input state'); input.position.set(-53,y,0); scene.add(input); experimentObjects.push(input);
+  const output=interactive(new THREE.Mesh(new THREE.SphereGeometry(.48,12,8),mats.pink), 'OUTPUT: REFLECTION OF SOURCE SPACE', 'The output is a reconstructed reflection of the space or source region where the starlight was generated. It is an output observation to be compared against the input stream; it is not automatically a confirmed image of the source or proof of where the light originated.', 'Experiment output state; interpretation required'); output.position.set(53,y,0); scene.add(output); experimentObjects.push(output);
+  tube([new THREE.Vector3(-53,y,0),new THREE.Vector3(-47,y,0),new THREE.Vector3(-42,y,0)],.08,mats.fiberA); tube([new THREE.Vector3(42,y,0),new THREE.Vector3(48,y,0),new THREE.Vector3(53,y,0)],.08,mats.fiberC);
+  label('INPUT · STARLIGHT',new THREE.Vector3(-53,y-1.1,0),'#75dfff'); label('OUTPUT · REFLECTION OF SOURCE SPACE',new THREE.Vector3(53,y-1.1,0),'#ffadc6');
+  experimentObjects.push(label('ST★RLIGHT EXPERIMENT 01',new THREE.Vector3(0,y-1.1,0),'#fff0a3'));
+  document.querySelector('#experiment-log').textContent='Experiment 01 added: starlight → source-space reflection';
+  document.querySelector('#add-starlight').disabled=true;
+}
+function clearExperiments() { for(const object of experimentObjects) { if(object.parent) object.parent.remove(object); else if(object.element?.parentNode) object.element.parentNode.removeChild(object.element); } experimentObjects.length=0; experimentCount=0; document.querySelector('#experiment-log').textContent='No experiment added'; document.querySelector('#add-starlight').disabled=false; }
+document.querySelector('#add-starlight').addEventListener('click',addStarlightExperiment); document.querySelector('#clear-experiments').addEventListener('click',clearExperiments);
 const controls = new OrbitControls(camera, canvas); controls.target.set(0, 2, 0); controls.enableDamping = true; controls.enablePan = true; controls.rotateSpeed = .75; controls.minDistance = 18; controls.maxDistance = 180;
 const initialCamera = camera.position.clone(), initialTarget = controls.target.clone();
 document.querySelector('#reset-view').addEventListener('click',()=>{ camera.position.copy(initialCamera); controls.target.copy(initialTarget); controls.update(); info.classList.remove('visible'); });

@@ -147,7 +147,14 @@ The three required top-level state groups are:
 - **ionic compute state** — active chambers, addressing, control waveforms, fields, temperatures, operations, health data, pre-state, post-state, and error estimates;
 - **output state** — raw and transformed signals, classified features, candidate interpretations, uncertainty, and artifact references.
 
-The raw and intermediate measurements must be retained. Interpretation comes afterward. The complete field list and record structure are in [`EXPERIMENT-DATA.md`](EXPERIMENT-DATA.md).
+The raw and intermediate measurements must be retained. Interpretation comes afterward. The first button-created experiment is:
+
+```text
+input:  starlight
+output: reflection/reconstruction of the space where the light was generated
+```
+
+The output is an observation to analyze, not an assumed proof of source location. The complete field list and record structure are in [`EXPERIMENT-DATA.md`](EXPERIMENT-DATA.md).
 
 ## 5. Fundamental constraints
 

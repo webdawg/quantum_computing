@@ -21,6 +21,17 @@ output_state:
 
 If a state cannot be measured, preserve the field as `unknown`, not as zero, null-by-default, or an inferred value.
 
+## First experiment: starlight to source-space reflection
+
+The first button-created experiment uses:
+
+```text
+input:  starlight
+output: a reconstructed reflection/observation of the space where the light was generated
+```
+
+The output is a data product to compare against the input stream. It is not automatically a confirmed image of the source or proof of the light's origin. The experiment must preserve the input state, ionic compute state, output state, raw measurements, intermediate measurements, calibration, and uncertainty.
+
 ## Stream record
 
 A minimum stream record should include:
@@ -79,7 +90,7 @@ input_state:
 
 processing_stages:
   - stage_id: string
-    stage_type: fabricated_elemental_layer | herbertsmithite_mirror | hollow_core_fiber | unknown_layer | ionic_chamber | experiment_interface | other
+    stage_type: fabricated_elemental_layer | herbertsmithite_mirror | hollow_core_fiber | unknown_layer | ionic_chamber | experiment_interface | starlight_input | source_space_reflection_output | other
     timestamp_start_utc: timestamp
     timestamp_end_utc: timestamp
     measured_input: data | unknown
