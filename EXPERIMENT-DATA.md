@@ -188,6 +188,21 @@ raw starlight
 
 No derived interpretation may replace the raw or intermediate measurements. Every derived value must point to the raw records, calibration records, and processing version that produced it.
 
+## First experiment stage operations
+
+The first visible experiment uses these explicit operations:
+
+1. **Acquire / read** — measure the incoming starlight.
+2. **Interface / read** — measure interaction with the fabricated elemental layer.
+3. **Reflect / angular transform** — measure reflection from the herbertsmithite mirror across angles and optical states.
+4. **Guide / preserve** — measure what the Hollow Core Fiber carries, loses, delays, or changes.
+5. **Unknown transform** — record before/after states around the unknown layers without assigning an invented function.
+6. **Read / compute** — perform multi-angle laser readout and ionic operations, recording controls and errors.
+7. **Capture / route** — capture light with crystals and couple it into fibers for separate experiments.
+8. **Reconstruct / interpret** — produce the image/reflection output while retaining uncertainty and raw evidence.
+
+Every operation must have a stage record, even when the operation is only a hypothesis or is explicitly unknown.
+
 ## Sorting outputs
 
 Outputs should initially be sorted into broad, non-exclusive classes:

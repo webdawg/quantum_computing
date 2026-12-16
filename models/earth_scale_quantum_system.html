@@ -85,8 +85,26 @@ function addStarlightExperiment() {
   const output=interactive(new THREE.Mesh(new THREE.SphereGeometry(1.35,24,16),outputMaterial), 'OUTPUT: IMAGE FROM ANOTHER WORLD', 'This generated world image represents the experiment output: a reconstructed reflection or image of the space where the input light was generated. It is a data product to compare against the input stream, not automatically a confirmed image of another world or proof of source location.', 'Experiment output state; interpretation required'); output.position.set(38,y,0); scene.add(output); experimentObjects.push(output);
   for(let i=0;i<8;i++){ const a=i*Math.PI/4; glowBeam(new THREE.Vector3(38+Math.cos(a)*1.4,y+Math.sin(a)*1.4,0),new THREE.Vector3(38+Math.cos(a)*2.5,y+Math.sin(a)*2.5,0),.05); }
   tube([new THREE.Vector3(-36,y,0),new THREE.Vector3(-19,y,0),new THREE.Vector3(-2,y,0)],.11,mats.fiberA); tube([new THREE.Vector3(2,y,0),new THREE.Vector3(19,y,0),new THREE.Vector3(36,y,0)],.11,mats.fiberC);
+  const stageData=[
+    [-48,'ACQUIRE / READ','STARLIGHT INPUT','Measure incoming direction, timing, spectrum, intensity, polarization, spatial structure, and instrument state.','Measured input; source interpretation open'],
+    [-36,'INTERFACE / READ','FAB LAYER','Record how the fabricated elemental layer interacts with the incoming stream. Its element and mechanism are unknown.','Element unknown'],
+    [-24,'REFLECT / ANGULAR TRANSFORM','HERBERTSMITHITE MIRROR','Measure reflection, angle, wavelength, polarization, phase, loss, and crosstalk at the herbertsmithite mirror.','Mirror hypothesis; optical behavior requires measurement'],
+    [-12,'GUIDE / PRESERVE','HOLLOW CORE FIBER','Carry the reflected light through the hollow-core path while recording coupling, loss, timing, and mode changes.','Conceptual guide; fiber behavior unvalidated'],
+    [0,'UNKNOWN TRANSFORM','UNKNOWN LAYERS','Record before/after states around the fabricated layers. Do not assign a function until it is defined experimentally.','Intentionally unknown'],
+    [12,'READ / COMPUTE','IONIC DEVICES','Use many-direction laser readout and ionic operations to measure or transform the matter state; record all controls and errors.','Conceptual ionic computation'],
+    [24,'CAPTURE / ROUTE','CRYSTAL + FIBER','Capture the resulting light with crystals and couple it into fibers routed to separate experiments.','Crystal/fiber coupling requires measurement'],
+    [36,'RECONSTRUCT / INTERPRET','OTHER-WORLD IMAGE','Construct an output image or reflection of the source space, retaining raw data and uncertainty instead of assuming the interpretation.','Derived output; interpretation required']
+  ];
+  const stagePoints=stageData.map(([x])=>new THREE.Vector3(x,y+2.1,0));
+  for(let i=0;i<stageData.length;i++) {
+    const [x,operation,name,body,status]=stageData[i];
+    const node=interactive(new THREE.Mesh(new THREE.SphereGeometry(.3,10,8),i===4?mats.pink:(i<3?mats.green:mats.blue)),operation+' — '+name,body,status); node.position.set(x,y+2.1,0); scene.add(node); experimentObjects.push(node);
+    experimentObjects.push(label(operation,new THREE.Vector3(x,y+3.0,0),i===4?'#ff9ab7':'#a7eaff'));
+    experimentObjects.push(label(name,new THREE.Vector3(x,y+1.15,0),'#d4e5ff'));
+    if(i<stagePoints.length-1) tube([stagePoints[i],stagePoints[i+1]],.035,mats.beam);
+  }
   experimentObjects.push(label('INPUT · STARLIGHT',new THREE.Vector3(-38,y-2.2,0),'#ffd36b')); experimentObjects.push(label('IONIC COMPUTE STATE',new THREE.Vector3(0,y-2.2,0),'#75dfff')); experimentObjects.push(label('OUTPUT · IMAGE FROM ANOTHER WORLD',new THREE.Vector3(38,y-2.5,0),'#ffadc6'));
-  experimentObjects.push(label('★ STARLIGHT EXPERIMENT 01 · METAPHYSICAL DATA FLOW ★',new THREE.Vector3(0,y+3.2,0),'#fff0a3'));
+  experimentObjects.push(label('★ STARLIGHT EXPERIMENT 01 · METAPHYSICAL DATA FLOW ★',new THREE.Vector3(0,y+4.2,0),'#fff0a3'));
   document.querySelector('#experiment-log').textContent='Experiment 01 added above device: starlight → ionic state → other-world image';
   document.querySelector('#add-starlight').disabled=true;
 }
