@@ -149,34 +149,43 @@ for(let b=0;b<4;b++) {
   const y=bundleYs[b], fm=fiberMats[b];
   for(let j=0;j<9;j++) {
     const z=-2.1+j*.52;
-    interactive(tube([new THREE.Vector3(7,y,z),new THREE.Vector3(17,y+(j-4)*.06,z*.7),new THREE.Vector3(29,y*.72,z*.35)],.045,fm), 'Optical fiber bundle', 'This bundle carries a selected class of controlled light from the ionic work layer toward the telescope receiver. The colors indicate different conceptual fiber types or channels, not a finalized fiber specification.', 'Conceptual optical interconnect');
+    interactive(tube([new THREE.Vector3(7,y,z),new THREE.Vector3(17,y+(j-4)*.06,z*.7),new THREE.Vector3(29,y*.72,z*.35)],.045,fm), 'Optical fiber bundle', 'This bundle represents a selected class of controlled light channel. The colors indicate different conceptual fiber types or channels, not a finalized fiber specification.', 'Conceptual optical interconnect');
     const crystal=interactive(new THREE.Mesh(new THREE.OctahedronGeometry(.16,0),mats.green), 'Crystal-terminated fiber interface', 'The green marker represents a crystal attached or coupled at the end of a fiber. The intended research question is whether an atomically controlled crystal/fiber interface can preserve, transform, sense, or emit the required optical and quantum information.', 'Proposed interface; atomic attachment method unspecified'); crystal.position.set(29,y*.72,z*.35); scene.add(crystal);
   }
 }
 label('fiber bundles with atomically attached crystal interfaces',new THREE.Vector3(17,7.2,0),'#d7b8ff');
 label('type A · type B · type C · reference bundle',new THREE.Vector3(17,-7.0,0),'#c9a9ff');
 
-// Telescope receiver at right: Rubin-like 8.4 m primary concept, not exact engineering replica
+// Telescope-inspired collector at right: Rubin-like 8.4 m primary concept, not an actual receiver.
 const telescope=new THREE.Group(); telescope.position.set(42,1,0); scene.add(telescope);
 // open paraboloid dish facing left: vertex at x=0, rim toward +x
 const verts=[], inds=[], seg=64, rings=14, R=7.2, depth=3.5;
 for(let r=0;r<=rings;r++){ const q=r/rings, rad=R*q, x=depth*q*q; for(let s=0;s<seg;s++){const a=s/seg*Math.PI*2; verts.push(x,rad*Math.cos(a),rad*Math.sin(a));}}
 for(let r=0;r<rings;r++)for(let s=0;s<seg;s++){const a=r*seg+s,b=r*seg+(s+1)%seg,c=(r+1)*seg+(s+1)%seg,d=(r+1)*seg+s; inds.push(a,b,d,b,c,d);}
-const dish=interactive(new THREE.Mesh(new THREE.BufferGeometry(),mats.mirror), 'Rubin-Observatory-scale telescope receiver', 'The dish is a scale reference based on the Vera C. Rubin Observatory primary mirror: approximately 8.4 m across. In this concept it collects the outgoing optical field and focuses it onto a crystal-coupled receiver. It is not a detailed model of the Rubin telescope or a claim that the observatory can perform this role.', 'Scale reference / speculative receiver'); dish.geometry.setAttribute('position',new THREE.Float32BufferAttribute(verts,3)); dish.geometry.setIndex(inds); dish.geometry.computeVertexNormals(); telescope.add(dish);
-// focal receiver and support arms
-const focus=new THREE.Vector3(-1.7,0,0); const hub=interactive(new THREE.Mesh(new THREE.SphereGeometry(.7,16,12),mats.pink), 'Crystal-coupled focal receiver', 'This focal node is where the telescope concentrates received light onto a crystal/fiber/electronic interface. The required detector bandwidth, dynamic range, quantum efficiency, and protection from background light remain to be designed.', 'Conceptual receiver node'); hub.position.copy(focus); telescope.add(hub);
+const dish=interactive(new THREE.Mesh(new THREE.BufferGeometry(),mats.mirror), 'Rubin Observatory-inspired optical collector', 'This dish is inspired by the Vera C. Rubin Observatory and uses its approximately 8.4 m primary mirror as a visual scale reference. It is not an actual Rubin receiver and is not intended to reproduce the observatory engineering. Its role here is to collect incoming light and focus it onto crystal capture interfaces.', 'Inspired-by scale reference / conceptual collector'); dish.geometry.setAttribute('position',new THREE.Float32BufferAttribute(verts,3)); dish.geometry.setIndex(inds); dish.geometry.computeVertexNormals(); telescope.add(dish);
+// Crystal capture point and fiber output to separate experiments.
+const focus=new THREE.Vector3(-1.7,0,0); const hub=interactive(new THREE.Mesh(new THREE.SphereGeometry(.7,16,12),mats.pink), 'Crystal light-capture interface', 'Crystals at the focal interface capture the collected light and couple it into fibers. Those fibers then run to separate experiments rather than terminating in an assumed receiver. The crystal attachment, coupling efficiency, bandwidth, and loss budget remain open research questions.', 'Conceptual crystal-to-fiber capture node'); hub.position.copy(focus); telescope.add(hub);
 for(let a=0;a<4;a++){const ang=a*Math.PI/2; tube([focus,new THREE.Vector3(2.5,Math.cos(ang)*4.7,Math.sin(ang)*4.7)],.09,mats.pink,telescope);}
 box([3,1.4,1.4],new THREE.Vector3(5,0,0),mats.dark,telescope);
-label('RUBIN-OBSERVATORY-SCALE TELESCOPE RECEIVER',new THREE.Vector3(42,10,0),'#ff7fa5');
-label('8.4 m primary-mirror reference scale',new THREE.Vector3(42,-9,0),'#ffadc6');
-label('crystal-coupled focal interface',new THREE.Vector3(38,4,0),'#bfffee');
+label('RUBIN OBSERVATORY-INSPIRED OPTICAL COLLECTOR',new THREE.Vector3(42,10,0),'#ff7fa5');
+label('8.4 m primary-mirror reference scale · not actual receiver',new THREE.Vector3(42,-9,0),'#ffadc6');
+label('crystals capture light into fibers',new THREE.Vector3(38,4,0),'#bfffee');
 // incoming light rays from fiber crystal tips to focal point
 for(let i=0;i<16;i++){ const y=-5.8+i*.78,z=-3+i*.4; glowBeam(new THREE.Vector3(29,y*.72,z*.35),new THREE.Vector3(38.5,0,0),.035); }
 
+// Crystal-coupled fiber runs to separate experimental stations.
+const experimentNames=['Experiment A','Experiment B','Experiment C','Experiment D'];
+for(let i=0;i<4;i++) {
+  const y=bundleYs[i];
+  const station=interactive(box([2.4,1.4,1.8],new THREE.Vector3(53,y,0),mats.dark),experimentNames[i], 'A separate experiment receiving light through a crystal-coupled fiber from the Rubin Observatory-inspired collector. The experiment type is intentionally left open for the research program.', 'Conceptual destination');
+  tube([new THREE.Vector3(40.3,0,0),new THREE.Vector3(46,y*.55,0),new THREE.Vector3(51.7,y,0)],.06,fiberMats[i]);
+  const crystal=interactive(new THREE.Mesh(new THREE.OctahedronGeometry(.22,0),mats.green), 'Experiment crystal coupler', 'This crystal marks the fiber input to '+experimentNames[i]+'. It captures or couples the light into the experiment-specific apparatus.', 'Conceptual fiber endpoint'); crystal.position.set(51.7,y,0); scene.add(crystal);
+  label(experimentNames[i],new THREE.Vector3(53,y+1.2,0),'#ffadc6');
+}
 // scale labels and annotation arrows
 label('controlled light',new THREE.Vector3(-20,7.5,0),'#40bfff');
 label('ionic work layer',new THREE.Vector3(-3,8.0,0),'#ffb642');
-label('received optical output',new THREE.Vector3(31,6.5,0),'#ff5f8f');
+label('crystal-captured light → experiments',new THREE.Vector3(46,7.5,0),'#ff5f8f');
 
 const raycaster=new THREE.Raycaster(), pointer=new THREE.Vector2();
 canvas.addEventListener('pointerdown',(event)=>{ canvas.classList.remove('clickable'); canvas.setPointerCapture?.(event.pointerId); });

@@ -84,7 +84,13 @@ The phrase **"trillions of laser inputs"** is intentionally provisional. The arc
 
 A design with a trillion logical control channels is not automatically a design requiring a trillion physically independent lasers. The bill of materials, optical power, heat load, crosstalk, calibration burden, and failure containment must be modeled explicitly.
 
-### 3.5 Ionic devices
+### 3.5 Rubin Observatory-inspired optical collector and experiments
+
+The far-end collector is **inspired by the Vera C. Rubin Observatory**, not an actual Rubin receiver and not a claim that the observatory can perform this role. Its primary mirror is a visual scale reference.
+
+Crystals at the focal interface capture or couple the collected light into fibers. Those fibers are then routed to different experiments. The experiment types, crystal attachment method, coupling efficiency, bandwidth, losses, and fiber routing remain open.
+
+### 3.6 Ionic devices
 
 The initial project proposal uses **ionic devices** as the local transduction and control layer between photonics, materials, and classical electronics. This term must be defined experimentally. Candidate meanings include:
 
@@ -96,7 +102,7 @@ The initial project proposal uses **ionic devices** as the local transduction an
 
 No single one of these should be assumed. The first milestone is a taxonomy and a comparison against photonic, electronic, microwave, and magnetic control approaches.
 
-### 3.6 Classical coordination and fault management
+### 3.7 Classical coordination and fault management
 
 A planetary-scale system requires a classical control plane for:
 
