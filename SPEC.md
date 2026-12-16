@@ -2,13 +2,13 @@
 
 ## 1. Project premise
 
-Explore whether a quantum computer could be grown or assembled at planetary scale: giant arrays of herbertsmithite-based optical splitters coupled to photonic control systems and ionic devices.
+Explore whether a quantum computer could be grown or assembled at planetary scale: giant arrays of herbertsmithite mirrors coupled through unknown layered fabrication to photonic control systems and ionic devices.
 
 The corrected initial working hypothesis is:
 
 > **Herbertsmithite is part of the optical input factor: giant arrays receive light over many angles and reflect, split, redirect, or otherwise transform it into controlled optical channels that drive downstream ionic devices.**
 
-The material may also provide quantum-spin behavior, but this specification's primary architectural role for herbertsmithite is the optical splitter/reflector array—not merely a passive quantum substrate.
+The material may also provide quantum-spin behavior, but this specification's primary architectural role for herbertsmithite is the optical mirror/input array—not merely a passive quantum substrate.
 
 The phrase **"the size of the Earth"** is an architectural scale target, not a claim that a single coherent quantum state can span the planet. The design must distinguish:
 
@@ -28,11 +28,13 @@ See [`docs/VIDEO_NOTES.md`](docs/VIDEO_NOTES.md) for the source link and transcr
 
 ## 3. Proposed system layers
 
-### 3.1 Herbertsmithite optical splitter array
+### 3.1 Herbertsmithite optical mirror array
 
 Primary role in this architecture: an array of herbertsmithite-based optical elements forming part of the input and routing factor.
 
-The target concept is a giant, tiled, layered, or volumetric array that can accept incident light over many directions and reflect, split, redirect, phase-shift, or otherwise transform it into addressable output channels. The phrase **"from any direction"** is a design target for wide-angle or multi-angle acceptance; it is not yet a demonstrated material property.
+The target concept is a giant array of herbertsmithite mirrors that can accept incident light over many directions and reflect it into the next fabricated layer. The phrase **"from any direction"** is a design target for wide-angle or multi-angle acceptance; it is not yet a demonstrated material property.
+
+Any additional optical, ionic, electronic, or photonic function is currently **unknown**. The working manufacturing analogy is layered fabrication: additional layers may be deposited, patterned, or attached on top of the herbertsmithite mirror in a way analogous to the stacked layers used in modern CPU production. We should not assign those layers a function until the concept is defined.
 
 Candidate implementation questions include:
 
@@ -42,7 +44,8 @@ Candidate implementation questions include:
 - wavelength, polarization, and phase selectivity;
 - whether each element is independently tunable;
 - how arrays avoid optical crosstalk and destructive interference;
-- how the array couples to fibers, waveguides, and ionic chambers.
+- what unknown layers are fabricated on top of the mirror;
+- how the layered structure couples to fibers, waveguides, and ionic chambers.
 
 Required properties:
 
@@ -56,9 +59,15 @@ Required properties:
 
 The current source material identifies substantial obstacles, including copper substitutions in nominally non-magnetic zinc sites. Material purity and defect control are therefore first-order architecture constraints, not manufacturing details to defer.
 
-### 3.2 Photonic control fabric
+### 3.2 Unknown layered interface
 
-Working hypothesis: the herbertsmithite splitter array is the first optical transformation stage, after which an extremely large optical-control fabric distributes channels to quantum and ionic devices through hierarchical addressing rather than one independent laser per chamber.
+The function of the material or device layers placed on top of the herbertsmithite mirror is intentionally **unknown** at this stage. Do not call this stage a prism, modulator, splitter, or conditioning block until the operator defines the intended mechanism.
+
+The fabrication concept is layered, like modern CPU production: herbertsmithite is the mirror/base layer, and additional unknown layers are built over it. The eventual layers may interface with photonic control, fibers, and ionic devices, but their structure and function remain open.
+
+### 3.3 Photonic control fabric
+
+Working hypothesis: after reflection from the herbertsmithite mirror and passage through the unknown layered interface, an extremely large optical-control fabric distributes channels to quantum and ionic devices through hierarchical addressing rather than one independent laser per chamber.
 
 The phrase **"trillions of laser inputs"** is intentionally provisional. The architecture must compare:
 
@@ -71,7 +80,7 @@ The phrase **"trillions of laser inputs"** is intentionally provisional. The arc
 
 A design with a trillion logical control channels is not automatically a design requiring a trillion physically independent lasers. The bill of materials, optical power, heat load, crosstalk, calibration burden, and failure containment must be modeled explicitly.
 
-### 3.3 Ionic devices
+### 3.4 Ionic devices
 
 The initial project proposal uses **ionic devices** as the local transduction and control layer between photonics, materials, and classical electronics. This term must be defined experimentally. Candidate meanings include:
 
@@ -83,7 +92,7 @@ The initial project proposal uses **ionic devices** as the local transduction an
 
 No single one of these should be assumed. The first milestone is a taxonomy and a comparison against photonic, electronic, microwave, and magnetic control approaches.
 
-### 3.4 Classical coordination and fault management
+### 3.5 Classical coordination and fault management
 
 A planetary-scale system requires a classical control plane for:
 
@@ -184,22 +193,23 @@ The first decisive experiment is not building an Earth-scale array. It is a cont
 
 ## 6. Immediate open questions
 
-1. What exact optical mechanism makes herbertsmithite a splitter or reflector?
+1. What exact optical mechanism makes herbertsmithite the mirror?
 2. What does "from any direction" mean quantitatively: solid angle, numerical aperture, or angular tolerance?
-3. Are the array elements natural crystals, engineered films, metasurfaces, or composites?
-4. What are the wavelength, polarization, phase, loss, and crosstalk characteristics?
-5. What exact physical meaning does "ionic device" have in this project?
-6. Are the qubits copper spins, emergent spinons, trapped ions, or a hybrid?
-7. What does a "laser input" count: an independent source, modulator, wavelength, waveguide, or addressable channel?
-8. Is Earth-scale computation one coherent machine, a network of modules, or an Earth-sized support/control system?
-9. What is the smallest multi-angle herbertsmithite-array experiment that could falsify the central optical-splitter hypothesis?
+3. What unknown layers are fabricated on top of the herbertsmithite mirror?
+4. Are those layers optical, ionic, electronic, photonic, or another class entirely?
+5. What are the wavelength, polarization, phase, loss, and crosstalk characteristics of the mirror and layers?
+6. What exact physical meaning does "ionic device" have in this project?
+7. Are the qubits copper spins, emergent spinons, trapped ions, or a hybrid?
+8. What does a "laser input" count: an independent source, modulator, wavelength, waveguide, or addressable channel?
+9. Is Earth-scale computation one coherent machine, a network of modules, or an Earth-sized support/control system?
+10. What is the smallest multi-angle herbertsmithite-mirror experiment that could falsify the central mirror hypothesis?
 
 ## 7. Non-claims
 
 This repository does not currently claim that:
 
 - herbertsmithite is a working universal quantum computer;
-- herbertsmithite has been demonstrated as the proposed wide-angle optical splitter;
+- herbertsmithite has been demonstrated as the proposed wide-angle optical mirror;
 - herbertsmithite can support trillion-scale addressability;
 - ionic devices can control herbertsmithite spins or optical outputs;
 - an Earth-sized coherent quantum state is physically or technologically feasible;
