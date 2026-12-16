@@ -90,7 +90,20 @@ The far-end collector is **inspired by the Vera C. Rubin Observatory**, not an a
 
 Crystals at the focal interface capture or couple the collected light into fibers. Those fibers are then routed to different experiments. The experiment types, crystal attachment method, coupling efficiency, bandwidth, losses, and fiber routing remain open.
 
-### 3.6 Ionic devices
+### 3.6 Ionic devices and multi-angle laser readout
+
+The ionic devices are not assumed to be readable from one direction. The experiment requires many lasers aimed from many directions around the ionic array so the internal matter state can be interrogated through angularly diverse optical measurements.
+
+The readout architecture must record, for every laser/readout channel:
+
+- laser position and pointing direction;
+- wavelength and bandwidth;
+- power and pulse shape;
+- phase, polarization, and timing;
+- target chamber or volume;
+- detector position and collection geometry;
+- measured response and calibration;
+- crosstalk, saturation, and missing channels.
 
 The initial project proposal uses **ionic devices** as the local transduction and control layer between photonics, materials, and classical electronics. This term must be defined experimentally. Candidate meanings include:
 
@@ -100,7 +113,7 @@ The initial project proposal uses **ionic devices** as the local transduction an
 - ion-sensitive or ionically gated spin devices;
 - ionic routing, sensing, or adaptive calibration elements.
 
-No single one of these should be assumed. The first milestone is a taxonomy and a comparison against photonic, electronic, microwave, and magnetic control approaches.
+No single one of these should be assumed. The first milestone is a taxonomy and a comparison against photonic, electronic, microwave, and magnetic control approaches, followed by a multi-angle laser readout test on a small ionic volume.
 
 ### 3.7 Classical coordination and fault management
 

@@ -100,6 +100,21 @@ ionic_compute_state:
   pressure_or_vacuum: data | unknown
   applied_fields: data | unknown
   laser_control_state: data | unknown
+  laser_readout_channels:
+    channel_id: string
+    laser_position: data | unknown
+    pointing_direction: data | unknown
+    wavelength_nm: number | unknown
+    bandwidth_nm: number | unknown
+    power: number | unknown
+    pulse_shape: data | unknown
+    phase: data | unknown
+    polarization: data | unknown
+    timing: data | unknown
+    target_chamber_or_volume: data | unknown
+    detector_geometry: data | unknown
+    measured_response: data | unknown
+    crosstalk_or_saturation: data | unknown
   control_waveforms: data | unknown
   gate_or_operation_sequence: data | unknown
   state_before_compute: data | unknown
