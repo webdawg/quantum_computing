@@ -26,11 +26,11 @@ If a state cannot be measured, preserve the field as `unknown`, not as zero, nul
 The first button-created experiment uses:
 
 ```text
-input:  starlight
-output: a reconstructed reflection/observation of the space where the light was generated
+input:  starlight from a visible star/source marker
+output: an image/reconstruction of another world or the source space where the light was generated
 ```
 
-The output is a data product to compare against the input stream. It is not automatically a confirmed image of the source or proof of the light's origin. The experiment must preserve the input state, ionic compute state, output state, raw measurements, intermediate measurements, calibration, and uncertainty.
+The output is a data product to compare against the input stream. The model visualizes it as an image from another world, but the experiment must not automatically treat that image as a confirmed other world or proof of the light's origin. It must preserve the input state, ionic compute state, output state, raw measurements, intermediate measurements, calibration, and uncertainty.
 
 ## Stream record
 

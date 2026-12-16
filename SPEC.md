@@ -150,11 +150,11 @@ The three required top-level state groups are:
 The raw and intermediate measurements must be retained. Interpretation comes afterward. The first button-created experiment is:
 
 ```text
-input:  starlight
-output: reflection/reconstruction of the space where the light was generated
+input:  starlight from a visible star/source marker
+output: image/reconstruction of another world or the source space where the light was generated
 ```
 
-The output is an observation to analyze, not an assumed proof of source location. The complete field list and record structure are in [`EXPERIMENT-DATA.md`](EXPERIMENT-DATA.md).
+The output is an observation to analyze. The model may visualize it as an image from another world, but that is not an assumed proof of another world or source location. The complete field list and record structure are in [`EXPERIMENT-DATA.md`](EXPERIMENT-DATA.md).
 
 ## 5. Fundamental constraints
 

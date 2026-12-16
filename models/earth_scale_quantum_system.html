@@ -63,14 +63,25 @@ function interactive(object, title, body, status='Conceptual / unvalidated') { o
 function showInfo(data) { infoTitle.textContent=data.title; infoBody.textContent=data.body; infoStatus.textContent='Status: '+data.status; info.classList.add('visible'); }
 document.querySelector('#close-info').addEventListener('click',()=>info.classList.remove('visible'));
 const experimentObjects=[]; let experimentCount=0;
+function makeOtherWorldTexture() {
+  const canvas=document.createElement('canvas'); canvas.width=256; canvas.height=128; const ctx=canvas.getContext('2d');
+  const gradient=ctx.createLinearGradient(0,0,0,128); gradient.addColorStop(0,'#173d72'); gradient.addColorStop(.5,'#16718b'); gradient.addColorStop(1,'#071a42'); ctx.fillStyle=gradient; ctx.fillRect(0,0,256,128);
+  ctx.fillStyle='#67b85d'; ctx.beginPath(); ctx.moveTo(24,35); ctx.lineTo(68,20); ctx.lineTo(92,43); ctx.lineTo(76,66); ctx.lineTo(38,61); ctx.closePath(); ctx.fill();
+  ctx.fillStyle='#c7bd62'; ctx.beginPath(); ctx.moveTo(150,25); ctx.lineTo(214,32); ctx.lineTo(230,65); ctx.lineTo(190,85); ctx.lineTo(145,68); ctx.closePath(); ctx.fill();
+  ctx.fillStyle='rgba(220,245,255,.7)'; ctx.beginPath(); ctx.ellipse(58,91,38,8,-.15,0,Math.PI*2); ctx.fill(); ctx.beginPath(); ctx.ellipse(185,103,48,7,.12,0,Math.PI*2); ctx.fill();
+  return new THREE.CanvasTexture(canvas);
+}
 function addStarlightExperiment() {
   if(experimentCount>0) return;
   experimentCount=1;
   const y=-6.2;
-  const input=interactive(new THREE.Mesh(new THREE.SphereGeometry(.42,12,8),mats.blue), 'INPUT: STARLIGHT', 'The first experiment begins with starlight as the input stream. Record direction, arrival time, spectrum, intensity, polarization, phase/coherence where measurable, spatial structure, angular structure, correlations, and instrument state.', 'Experiment input state'); input.position.set(-53,y,0); scene.add(input); experimentObjects.push(input);
-  const output=interactive(new THREE.Mesh(new THREE.SphereGeometry(.48,12,8),mats.pink), 'OUTPUT: REFLECTION OF SOURCE SPACE', 'The output is a reconstructed reflection of the space or source region where the starlight was generated. It is an output observation to be compared against the input stream; it is not automatically a confirmed image of the source or proof of where the light originated.', 'Experiment output state; interpretation required'); output.position.set(53,y,0); scene.add(output); experimentObjects.push(output);
+  const input=interactive(new THREE.Mesh(new THREE.SphereGeometry(.55,16,12),mats.gold), 'INPUT: STARLIGHT', 'The first experiment begins with starlight as the input stream. The star is a visual source marker; record direction, arrival time, spectrum, intensity, polarization, phase/coherence where measurable, spatial structure, angular structure, correlations, and instrument state.', 'Experiment input state'); input.position.set(-53,y,0); scene.add(input); experimentObjects.push(input);
+  for(let i=0;i<8;i++){ const a=i*Math.PI/4; glowBeam(new THREE.Vector3(-53+Math.cos(a)*.7,y+Math.sin(a)*.7,0),new THREE.Vector3(-53+Math.cos(a)*1.7,y+Math.sin(a)*1.7,0),.045); }
+  const outputMaterial=new THREE.MeshStandardMaterial({map:makeOtherWorldTexture(),emissive:0x07152c,emissiveIntensity:.35,roughness:.8});
+  const output=interactive(new THREE.Mesh(new THREE.SphereGeometry(.9,24,16),outputMaterial), 'OUTPUT: IMAGE FROM ANOTHER WORLD', 'This generated world image represents the experiment output: a reconstructed reflection or image of the space where the input light was generated. It is a data product to compare against the input stream, not automatically a confirmed image of another world or proof of source location.', 'Experiment output state; interpretation required'); output.position.set(53,y,0); scene.add(output); experimentObjects.push(output);
+  for(let i=0;i<8;i++){ const a=i*Math.PI/4; glowBeam(new THREE.Vector3(53+Math.cos(a)*1.0,y+Math.sin(a)*1.0,0),new THREE.Vector3(53+Math.cos(a)*1.8,y+Math.sin(a)*1.8,0),.035); }
   tube([new THREE.Vector3(-53,y,0),new THREE.Vector3(-47,y,0),new THREE.Vector3(-42,y,0)],.08,mats.fiberA); tube([new THREE.Vector3(42,y,0),new THREE.Vector3(48,y,0),new THREE.Vector3(53,y,0)],.08,mats.fiberC);
-  label('INPUT · STARLIGHT',new THREE.Vector3(-53,y-1.1,0),'#75dfff'); label('OUTPUT · REFLECTION OF SOURCE SPACE',new THREE.Vector3(53,y-1.1,0),'#ffadc6');
+  label('INPUT · STARLIGHT',new THREE.Vector3(-53,y-1.1,0),'#ffd36b'); label('OUTPUT · IMAGE FROM ANOTHER WORLD',new THREE.Vector3(53,y-1.3,0),'#ffadc6');
   experimentObjects.push(label('ST★RLIGHT EXPERIMENT 01',new THREE.Vector3(0,y-1.1,0),'#fff0a3'));
   document.querySelector('#experiment-log').textContent='Experiment 01 added: starlight → source-space reflection';
   document.querySelector('#add-starlight').disabled=true;
