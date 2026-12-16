@@ -59,13 +59,17 @@ Required properties:
 
 The current source material identifies substantial obstacles, including copper substitutions in nominally non-magnetic zinc sites. Material purity and defect control are therefore first-order architecture constraints, not manufacturing details to defer.
 
-### 3.2 Unknown layered interface
+### 3.2 Hollow Core Fiber
+
+A named virtual tunnel connects the herbertsmithite mirror array to the unknown layers: **Hollow Core Fiber**. In this concept it is a low-interaction optical path for reflected light. The actual hollow-core geometry, guidance mechanism, coupling surfaces, loss budget, angular acceptance, and fabrication method remain unspecified.
+
+### 3.3 Unknown layered interface
 
 The function of the material or device layers placed on top of the herbertsmithite mirror is intentionally **unknown** at this stage. Do not call this stage a prism, modulator, splitter, or conditioning block until the operator defines the intended mechanism.
 
 The fabrication concept is layered, like modern CPU production: herbertsmithite is the mirror/base layer, and additional unknown layers are built over it. The eventual layers may interface with photonic control, fibers, and ionic devices, but their structure and function remain open.
 
-### 3.3 Photonic control fabric
+### 3.4 Photonic control fabric
 
 Working hypothesis: after reflection from the herbertsmithite mirror and passage through the unknown layered interface, an extremely large optical-control fabric distributes channels to quantum and ionic devices through hierarchical addressing rather than one independent laser per chamber.
 
@@ -80,7 +84,7 @@ The phrase **"trillions of laser inputs"** is intentionally provisional. The arc
 
 A design with a trillion logical control channels is not automatically a design requiring a trillion physically independent lasers. The bill of materials, optical power, heat load, crosstalk, calibration burden, and failure containment must be modeled explicitly.
 
-### 3.4 Ionic devices
+### 3.5 Ionic devices
 
 The initial project proposal uses **ionic devices** as the local transduction and control layer between photonics, materials, and classical electronics. This term must be defined experimentally. Candidate meanings include:
 
@@ -92,7 +96,7 @@ The initial project proposal uses **ionic devices** as the local transduction an
 
 No single one of these should be assumed. The first milestone is a taxonomy and a comparison against photonic, electronic, microwave, and magnetic control approaches.
 
-### 3.5 Classical coordination and fault management
+### 3.6 Classical coordination and fault management
 
 A planetary-scale system requires a classical control plane for:
 

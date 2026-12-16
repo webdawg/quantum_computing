@@ -106,6 +106,13 @@ for(let layer=0; layer<3; layer++) for(let row=0; row<5; row++) for(let col=0; c
 for(let i=0;i<4;i++) { const crystal=new THREE.Mesh(new THREE.OctahedronGeometry(.65,1),mats.green); crystal.position.set(-45+i*2.1,2.8,3.8); crystal.scale.set(.7,1.7,.7); scene.add(crystal); }
 // magnetic/optical control rings
 for(let i=0;i<3;i++){ const ring=new THREE.Mesh(new THREE.TorusGeometry(4.4-i*.65,.055,8,80),mats.green); ring.rotation.x=Math.PI/2; ring.position.set(-42,0,0); scene.add(ring); }
+// Virtual tunnel between the mirror array and the unknown layered section.
+const hollowFiberMaterial=new THREE.MeshPhysicalMaterial({color:0x5ee7ff,emissive:0x073b58,emissiveIntensity:.7,transparent:true,opacity:.22,roughness:.12,metalness:.25,side:THREE.DoubleSide});
+const hollowCoreFiber=interactive(new THREE.Mesh(new THREE.CylinderGeometry(1.05,1.05,4,32,1,true),hollowFiberMaterial), 'Hollow Core Fiber', 'A virtual hollow-core optical tunnel connecting the herbertsmithite mirror array to the unknown layered section. The hollow center represents a low-interaction path for reflected light; the actual fiber geometry, guidance mechanism, losses, and coupling remain to be specified.', 'Conceptual interconnect');
+hollowCoreFiber.rotation.z=Math.PI/2; hollowCoreFiber.position.set(-35,0,0); scene.add(hollowCoreFiber);
+for(const x of [-37,-33]) { const ring=new THREE.Mesh(new THREE.TorusGeometry(1.05,.08,10,32),mats.fiberA); ring.rotation.y=Math.PI/2; ring.position.set(x,0,0); scene.add(ring); }
+glowBeam(new THREE.Vector3(-37,0,0),new THREE.Vector3(-33,0,0),.12);
+label('Hollow Core Fiber',new THREE.Vector3(-35,1.8,0),'#75e7ff');
 
 // Unknown layers and downstream light manifold
 interactive(box([4,5,4], new THREE.Vector3(-31,0,0), mats.dark), 'UNKNOWN OVERLAY LAYER', 'Unknown. This block represents one or more layers fabricated on top of the herbertsmithite mirror, analogous in spirit to the stacked layers used in modern CPU production. The project has not yet specified whether the layer is optical, ionic, electronic, photonic, or something else.', 'Intentionally unspecified; requires research definition');
