@@ -27,7 +27,7 @@
 </head>
 <body>
 <canvas id="scene"></canvas>
-<div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Herbertsmithite-inspired quantum-matter control → photonic splitting → 200,000 conceptual ionic laser chambers → crystal-terminated fiber telescope receiver.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p><b>Drag directly on the model to orbit</b> · wheel to zoom · right-drag to pan</p></div>
+<div id="hud"><h1>Earth-scale quantum computer — concept</h1><p>Multi-angle optical input → giant herbertsmithite splitter/reflector array → 200,000 conceptual ionic laser chambers → crystal-terminated fiber telescope receiver.</p><p><b>Speculative model:</b> geometry illustrates the proposal; it does not establish that these components can be physically coupled.</p><p><b>Drag directly on the model to orbit</b> · wheel to zoom · right-drag to pan</p></div>
 <div id="legend"><div><span class="swatch" style="background:#62ffad"></span>quantum material / crystal</div><div><span class="swatch" style="background:#40bfff"></span>controlled light path</div><div><span class="swatch" style="background:#ffb642"></span>ionic laser chambers</div><div><span class="swatch" style="background:#ff5f8f"></span>fiber receiver / telescope</div><div style="margin-top:6px;color:#b9cbea">Click a component to inspect it</div></div>
 <div id="info"><button id="close-info" aria-label="Close information panel">×</button><div class="tag">component information</div><h2 id="info-title"></h2><p id="info-body"></p><p id="info-status"></p></div>
 <button id="reset-view" type="button">Reset view</button>
@@ -89,10 +89,15 @@ box([112,.25,20], new THREE.Vector3(0,-7.8,0), mats.dark);
 label('conceptual system axis', new THREE.Vector3(0,-7.2,10), '#8ca9d8');
 
 // Left: quantum matter / herbertsmithite control block
-const slab = interactive(box([10,7,7], new THREE.Vector3(-42,0,0), mats.dark), 'Herbertsmithite-inspired quantum matter', 'This block represents a candidate quantum-matter substrate: copper-spin sites in a zinc-spacer structure, with frustrated geometry and a possible quantum-spin-liquid state. The model uses this region as the source of controllable quantum states and light-modulation instructions.', 'Research hypothesis; herbertsmithite is not established as a universal quantum computer');
+const slab = interactive(box([10,7,7], new THREE.Vector3(-42,0,0), mats.dark), 'Herbertsmithite optical splitter / reflector array', 'This is the primary optical input factor in the corrected concept. Giant herbertsmithite-based arrays receive light over many angles and are hypothesized to reflect, split, redirect, phase-shift, or otherwise transform it into controlled output channels. The copper-spin and zinc-spacer structure remains relevant, but this model no longer treats herbertsmithite as merely a downstream quantum substrate.', 'Core architectural hypothesis; wide-angle optical behavior is not established');
 slab.material = new THREE.MeshStandardMaterial({color:0x123b32, emissive:0x06261c, emissiveIntensity:.5, metalness:.15, roughness:.42});
-label('HERBERTSMITHITE-INSPIRED QUANTUM MATTER', new THREE.Vector3(-42,5.2,0), '#62ffad');
-label('copper spins · zinc spacers · spin-liquid hypothesis', new THREE.Vector3(-42,-5.1,0), '#b5ffd9');
+label('HERBERTSMITHITE OPTICAL SPLITTER ARRAY', new THREE.Vector3(-42,5.2,0), '#62ffad');
+label('multi-angle input · reflect / split / redirect', new THREE.Vector3(-42,-5.1,0), '#b5ffd9');
+// Visible tiles represent a much larger herbertsmithite optical array.
+for(let row=0;row<3;row++) for(let col=0;col<5;col++) {
+  const tile=interactive(new THREE.Mesh(new THREE.BoxGeometry(1.35,.16,1.35),mats.green), 'Herbertsmithite array tile', 'A tile in the giant optical splitter array. The intended experiment is to illuminate it over a defined angular range and measure reflected and split outputs by wavelength, polarization, phase, loss, and crosstalk.', 'Conceptual tile; optical response requires measurement');
+  tile.position.set(-46.5+col*2.25,-1.8+row*1.8,3.65); tile.rotation.y=(row+col)*.12; scene.add(tile);
+}
 // crystal lattice on front face
 for(let layer=0; layer<3; layer++) for(let row=0; row<5; row++) for(let col=0; col<6; col++) {
   const x=-46.2+col*1.65+(row%2)*.75, y=-2.7+row*1.35, z=-3.62+layer*.22;
@@ -103,12 +108,12 @@ for(let i=0;i<4;i++) { const crystal=new THREE.Mesh(new THREE.OctahedronGeometry
 for(let i=0;i<3;i++){ const ring=new THREE.Mesh(new THREE.TorusGeometry(4.4-i*.65,.055,8,80),mats.green); ring.rotation.x=Math.PI/2; ring.position.set(-42,0,0); scene.add(ring); }
 
 // Splitter and controlled light manifold
-interactive(box([4,5,4], new THREE.Vector3(-31,0,0), mats.dark), 'Quantum-controlled optical splitter', 'This stage represents the interface that converts quantum-state measurements or control decisions into routed optical channels. Phase, polarization, wavelength, and power would need to be controlled here without adding unacceptable noise or destroying coherence.', 'Conceptual photonic interface; engineering design not yet specified');
-label('quantum-controlled optical splitter', new THREE.Vector3(-31,4.1,0), '#40bfff');
-const prism=interactive(new THREE.Mesh(new THREE.ConeGeometry(2.8,4,4),mats.blue), 'Optical splitting element', 'The blue prism is a visual stand-in for a programmable optical switch, phase element, metasurface, or integrated photonic splitter. It is not intended to imply that a literal prism performs the complete control operation.', 'Illustrative placeholder for a future optical-control technology'); prism.rotation.z=Math.PI/4; prism.position.set(-31,0,0); scene.add(prism);
+interactive(box([4,5,4], new THREE.Vector3(-31,0,0), mats.dark), 'Downstream optical conditioning block', 'This stage follows the herbertsmithite splitter array. It represents additional control of phase, polarization, wavelength, power, and channel routing after the primary multi-angle optical split.', 'Conceptual photonic interface; engineering design not yet specified');
+label('secondary optical routing / modulation stage', new THREE.Vector3(-31,4.1,0), '#40bfff');
+const prism=interactive(new THREE.Mesh(new THREE.ConeGeometry(2.8,4,4),mats.blue), 'Secondary optical routing stage', 'Herbertsmithite performs the primary split/reflect/redirect operation in this concept. This blue element is only a downstream programmable stage for additional phase, polarization, wavelength, or channel conditioning.', 'Illustrative downstream placeholder; not the primary splitter'); prism.rotation.z=Math.PI/4; prism.position.set(-31,0,0); scene.add(prism);
 const splitTargets=[new THREE.Vector3(-22,5,0),new THREE.Vector3(-22,1.7,0),new THREE.Vector3(-22,-1.7,0),new THREE.Vector3(-22,-5,0)];
 for(const t of splitTargets) glowBeam(new THREE.Vector3(-28.5,0,0),t,.12);
-label('light split / phase and polarization controlled here', new THREE.Vector3(-27,6.7,0), '#a7eaff');
+label('post-array phase / polarization conditioning', new THREE.Vector3(-27,6.7,0), '#a7eaff');
 
 // Ionic chamber field: 200,000 conceptual chambers represented by instancing
 const chamberGroup=new THREE.Group(); chamberGroup.position.set(-4,0,0); scene.add(chamberGroup);
